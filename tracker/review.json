@@ -1,6 +1,6 @@
 {
  "lessons": [
-  "Range calls failed on trend days (3, 5, 6, 17 Nov up; 23 Nov down): option walls are where price may stall, not a fence. Never lean against the trend printed by desk_brief.py; when a wall breaks, follow the break.",
+  "Range calls failed on trend days (3, 5, 6, 17, 30 Nov up; 23 Nov down): walls are where price may stall, not a fence. Never lean against the trend desk_brief.py prints; when a wall breaks, follow the break.",
   "Flip-flopping lost money (17 Nov: 11 calls in a day; 25-26 Nov lean flipped up/down/up). One call per session, changed only when its stop is hit; at most one replacement, then stay out.",
   "Stops 60-100 points away were hit by normal noise while direction was right. Stops and range edges are sized from dayMove (min_stop, min_half_range in desk_brief.py), never tighter.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid."
@@ -11,6 +11,12 @@
    "nifty": "Four scored: 54 wrong, 55 wrong, 56 right, 57 right. 54 leaned up off Thursday's close while the 5-day trend was flat and Friday opened 45 lower, so the lean never paid. 55 put its range edges 106 and 144 points from spot, half the 202-point minimum, and the floor broke within the hour.",
    "bank": "Two scored: 31 right, 32 wrong. 32 called a no-lean range with the trend down on the day and the week, and its floor sat 396 points from spot, under the 497-point minimum; the 63,000 floor gave way by 42 points.",
    "change": "Monday's Nifty call is a no-lean range with edges 257 and 293 points from spot; Bank Nifty leans down with the trend and gives no buy zone."
+  },
+  {
+   "date": "30-Nov-2026",
+   "nifty": "Two scored: 58 wrong, 59 right. 58 was a no-lean range written at Friday's close with the 5-day trend flat; Monday turned into a 543-point trend day and the 25,900 ceiling broke at 13:14 before the 25,500–25,550 buy zone ever came, so the range could not hold.",
+   "bank": "Two scored: 33 wrong, 34 right. 33 leaned down with Friday's 5-day trend, but Monday gapped up 533 and ran through the 64,000 stop in the first hour, so the lean never paid; the replacement 34 leaned up with the new trend and paid 952.",
+   "change": "Tuesday's Nifty call leans up with the trend, buys the retest of the broken 26,000 wall and has no sell zone; Bank Nifty does the same at 64,350–64,500 with the stop on the 64,000 wall."
   }
  ]
 }
