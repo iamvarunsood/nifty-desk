@@ -77,3 +77,4 @@
 30-Nov 04:49Z | data 30-Nov-2026 10:16 | spot 25781.4 | fetch refreshed | push PUSHED | bank call 33 stopped at 64,030, call 34 opened
 30-Nov 05:48Z | data 30-Nov-2026 11:15 | spot 25860 | fetch refreshed | push PUSHED | intraday, calls 58 and 34 kept open
 30-Nov 06:48Z | data 30-Nov-2026 12:14 | spot 25892 | fetch refreshed | push PUSHED | intraday, call 58 and bank 34 kept
+30-Nov 07:49Z | data 30-Nov-2026 13:14 | spot 25928.9 | fetch refreshed | push PUSHED | nifty call 58 stopped at 25,900, call 59 opened leaning up; bank 34 kept
