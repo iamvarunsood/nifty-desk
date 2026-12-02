@@ -91,3 +91,4 @@
 01-Dec 10:16Z | data 01-Dec-2026 15:40 | spot 25893.25 | fetch refreshed | push PUSHED | close run; calls 60 and 35 wrong; artifact v104
 02-Dec 03:50Z | data 02-Dec-2026 09:15 | spot 25715.55 | fetch refreshed | push PUSHED | intraday, calls 61/36 kept, no artifact
 02-Dec 04:49Z | data 02-Dec-2026 10:15 | spot 25601.65 | fetch refreshed | push PUSHED | bank call 36 stopped at 63,600, call 37 opened leaning down; nifty 61 kept 2 pts above its stop
+02-Dec 05:49Z | data 02-Dec-2026 11:15 | spot 25593 | fetch refreshed | push PUSHED | Nifty call 61 stopped at 25,600, replacement 62 leans down; add_repo tool absent (repo already in scope); rm -rf of workdir blocked, synced in place
