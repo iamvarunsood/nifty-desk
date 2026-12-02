@@ -4,7 +4,8 @@
   "Flip-flopping lost money (17 Nov: 11 calls in a day; 25-26 Nov lean flipped up/down/up). One call per session, changed only when its stop is hit; at most one replacement, then stay out.",
   "Stops 60-100 points away were hit by normal noise while direction was right. Stops and range edges are sized from dayMove (min_stop, min_half_range in desk_brief.py), never tighter.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
-  "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one."
+  "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
+  "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 leaned down after a 300/790-point morning fall, and all four reversed. Never lean in a direction the day has already moved a full dayMove; call the range or wait."
  ],
  "days": [
   {
@@ -24,6 +25,12 @@
    "nifty": "One scored: 60 wrong. 60 leaned up at Monday's close after a 543-point day; Tuesday opened 118 lower, never built on the 26,050 reclaim and closed 258 down at 25,893, under the 25,950 floor, so the lean never paid though the 25,850 stop held.",
    "bank": "One scored: 35 wrong. 35 leaned up at Monday's close after a 1,746-point day; Tuesday opened 426 lower, never closed back above 64,500 and ended 619 down at 64,168, under the 64,250 floor, so the lean never paid though the 64,000 stop held by 15.",
    "change": "Wednesday's calls take no lean on either index: a range with a level each way, and a lean only after a 15-min close beyond one of them."
+  },
+  {
+   "date": "02-Dec-2026",
+   "nifty": "Two scored: 61 wrong, 62 wrong. 61 was a no-lean range whose 25,600 floor broke in the first hour after a 93-point gap down. 62 leaned down at 11:15 after a 301-point fall, 46 points off the day's low; it dipped only 56 more to 25,537 (65 needed) and max pain at 25,700 pulled price back to 25,670, so the lean never paid.",
+   "bank": "Two scored: 36 wrong, 37 wrong. 36's 63,600 floor broke in the first hour after a 212-point gap down. 37 leaned down at 10:15 after a 789-point fall, 12 points off the low; it dipped 140 more (162 needed) and closed 407 higher at 63,786, so the lean never paid.",
+   "change": "Thursday's calls take no lean and no trade inside the range; a lean comes only after a 15-min close beyond a level, and never once the day has already moved a full dayMove in that direction."
   }
  ]
 }
