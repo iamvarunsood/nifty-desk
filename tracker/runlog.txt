@@ -108,3 +108,4 @@
 04-Dec 03:53Z | data 03-Dec-2026 15:40 | spot 25648.5 | fetch stale | push n/a (no build changes) | NSE fetch failed twice, HTTP 403 on /api/allIndices; desk views already written for Friday from this data, open calls 64/39 kept
 04-Dec 04:49Z | data 04-Dec-2026 10:14 | spot 25671 | fetch refreshed | push PUSHED | bank call 39 stopped, replacement 40 opened
 04-Dec 05:49Z | data 04-Dec-2026 11:15 | spot 25790 | fetch refreshed | push PUSHED | bank call 40 stopped, out till Monday
+04-Dec 06:48Z | data 04-Dec-2026 12:15 | spot 25699.05 | fetch refreshed | push PUSHED | add_repo tool absent, repo already in scope; synced via fetch/reset
