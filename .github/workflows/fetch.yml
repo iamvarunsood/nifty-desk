@@ -11,11 +11,11 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests
-      - run: python tracker/fetch_nse.py
+      - run: for i in 1 2 3; do python tracker/fetch_nse.py && exit 0; echo "attempt $i failed"; sleep 25; done; exit 1
       - run: |
           git config user.name fetch-bot && git config user.email fetch@users.noreply.github.com
           git add data/data.json data/brief.json

@@ -4,24 +4,39 @@ summary metrics, and writes data/data.json in exactly the shape the page templat
 import json, time, datetime, sys, re, pathlib
 import requests
 
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-      "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.nseindia.com/option-chain"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9",
+      "Accept-Encoding": "gzip, deflate", "Connection": "keep-alive", "Upgrade-Insecure-Requests": "1",
+      "sec-ch-ua": '"Chromium";v="131", "Not_A Brand";v="24", "Google Chrome";v="131"', "sec-ch-ua-mobile": "?0", "sec-ch-ua-platform": '"Windows"'}
+API = {"Accept": "application/json, text/plain, */*", "Referer": "https://www.nseindia.com/option-chain", "X-Requested-With": "XMLHttpRequest",
+       "Sec-Fetch-Dest": "empty", "Sec-Fetch-Mode": "cors", "Sec-Fetch-Site": "same-origin"}
 BASE = "https://www.nseindia.com"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "data.json"
 
-s = requests.Session(); s.headers.update(UA)
+s = None
+def warm():
+    """Fresh browser-like session: home page, then the option-chain page, to collect NSE's cookies."""
+    global s
+    s = requests.Session(); s.headers.update(UA)
+    for path in ("/", "/option-chain"):
+        try:
+            r = s.get(BASE + path, timeout=25); print("warm", path, r.status_code, len(s.cookies))
+        except Exception as e:
+            print("warm", path, type(e).__name__)
+        time.sleep(1.5)
 
-def g(path, tries=3):
+def g(path, tries=4):
     last = None
     for i in range(tries):
         try:
-            r = s.get(BASE + path, timeout=25)
+            r = s.get(BASE + path, headers=API, timeout=25)
             if r.status_code == 200:
                 return r.json()
             last = f"HTTP {r.status_code}"
         except Exception as e:
             last = f"{type(e).__name__}: {str(e)[:80]}"
-        time.sleep(4)
+        time.sleep(5 + 5 * i)
+        if i < tries - 1: warm()          # refused or bad body: start over with new cookies
     raise RuntimeError(f"{path} failed: {last}")
 
 def rnd(x, d=2): return round(x, d)
@@ -111,7 +126,7 @@ def futures_from_page():
         return None
 
 def main():
-    s.get(BASE + "/option-chain", timeout=25)          # cookies
+    warm()
     idx = g("/api/allIndices")
     ms = g("/api/marketStatus")
     cm = next((x for x in ms.get("marketState", []) if x.get("market") == "Capital Market"), {})
