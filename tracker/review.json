@@ -5,7 +5,7 @@
   "Stops 60-100 points away were hit by normal noise while direction was right. Stops and range edges are sized from dayMove (min_stop, min_half_range in desk_brief.py), never tighter.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
   "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
-  "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 leaned down after a 300/790-point morning fall, and all four reversed. Never lean in a direction the day has already moved a full dayMove; call the range or wait."
+  "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait."
  ],
  "days": [
   {
@@ -37,6 +37,12 @@
    "nifty": "One scored: 63 right. The no-lean range 25,450–25,900 held all day (low 25,481, high 25,820); Nifty closed 22 lower at 25,648 and no trade was triggered.",
    "bank": "One scored: 38 wrong. The no-lean range 63,200–64,400 broke at the floor: Bank Nifty opened 242 higher at 64,028 then fell 1,163 to 62,924, nearly two dayMoves, with the multi-day trend down; the floor sat 586 under the close, inside one dayMove, so a normal down day broke it, and the sell-the-bounce came only in the last hour.",
    "change": "Friday's Bank Nifty floor goes to 62,800, under Thursday's 62,924 low rather than above the 63,000 put wall, and the break is sold at the retest; Nifty keeps the no-lean range shape that held."
+  },
+  {
+   "date": "07-Dec-2026",
+   "nifty": "One scored: 65 right. The no-lean range 25,500–26,000 held all day (low 25,677, high 25,921); Nifty closed 222 higher at 25,921, at the day's high, and no trade was triggered.",
+   "bank": "One scored: 41 wrong. 41 leaned up at Monday's open after Friday's 843-point rise; Bank Nifty dipped 541 to 63,698 (stop 63,650 held by 48) and closed at 64,266, only 27 above the 64,239 it was called at (151 needed, target 64,800 never reached), so the lean never paid.",
+   "change": "Tuesday's calls take no overnight lean on either index: Nifty buys only a dip to the broken 25,820 that holds a 15-min close, Bank Nifty buys only after a 15-min close above 64,400; a lean after a full-dayMove previous session is now barred."
   }
  ]
 }
