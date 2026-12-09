@@ -30,7 +30,7 @@
    },
    {
     "label": "Structure",
-    "text": "15-Dec bull put spread: sell 25,650 PE ≈62, buy 25,550 PE ≈45 (25,500 at 37). Credit ≈17, risk ≈83 (₹5,395). Thin: skip if the gap is under ₹15. Enter on the 25,900 close; exit below 25,675."
+    "text": "15-Dec bull put spread: sell 25,650 PE ≈62, buy 25,550 PE ≈45 (25,500 at 37). Credit ≈17, risk ≈83 (₹5,395). Thin: skip below a ₹15 gap. Enter on the 25,900 close; exit under 25,675."
    },
    {
     "label": "Avoid",
