@@ -884,7 +884,7 @@
     },
     {
      "label": "Invalidation",
-     "text": "15-min close below 63,550, over one dayMove (584) under the close: call 44 wrong, close the put spread; only replacement is the sell of the bounce. A 15-min close above 65,000 is a break to follow."
+     "text": "15-min close below 63,550, a full dayMove under the close: call 44 wrong, close the put spread; only replacement is the sell of the bounce. A 15-min close above 65,000 is a break to follow."
     },
     {
      "label": "Structure",
