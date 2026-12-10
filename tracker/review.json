@@ -55,6 +55,12 @@
    "nifty": "One scored: 67 right. The no-lean range 25,675–26,150 held all day (low 25,840, high 26,042); Nifty closed 28 higher at 25,963, its third higher close in a row; the dip to 25,850–25,900 came and price closed back above 25,900, 187 short of the 26,150 target.",
    "bank": "One scored: 43 right. The no-lean range 63,550–65,000 held all day (low 63,986, high 64,571); the dip to 63,900–64,000 came, 64,000 held and the 64,500 target was reached before a 64,296 close, up 140.",
    "change": "none: both no-lean dip-and-reclaim shapes paid, so Thursday keeps them; floors stay beyond one dayMove under the close (25,675 and 63,550) and no overnight lean is taken despite three up closes."
+  },
+  {
+   "date": "10-Dec-2026",
+   "nifty": "One scored: 68 right by the box only. The no-lean range 25,675–26,150 held (low 25,704, high 26,008), but Nifty closed 244 lower at 25,719, a full dayMove; the dip-buy fired on the opening candle near 25,900, never approached 26,150 and ended about 180 under, stop 29 away.",
+   "bank": "One scored: 44 right by the box only. The range 63,550–65,000 held (low 63,833, high 64,492), but Bank Nifty closed 426 lower at 63,870; the buy fired on the 09:15 candle above 64,100, missed the 64,500 target by 8 points and ended about 230 under.",
+   "change": "Entry triggers no longer count the 09:15 candle (first valid close is 09:30) and targets sit short of the wall (50 points Nifty, 100 Bank Nifty); Friday takes no lean after Nifty's full-dayMove fall, and no buying while Nifty's trend reads down."
   }
  ]
 }
