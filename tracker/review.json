@@ -5,7 +5,8 @@
   "Stops 60-100 points away were hit by noise while direction was right. Size stops and range edges from dayMove (min_stop, min_half_range in desk_brief.py), never tighter; floors inside one dayMove of the close broke on 2 and 3 Dec.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
   "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
-  "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait."
+  "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait.",
+  "Opening triggers lost on 10 and 11 Dec: the 09:15 buy and a gap-down sell both reversed. A gap through a trigger is not a trigger; trade only a 09:30-or-later 15-min reclaim. No conditional trade against a full-dayMove reversal."
  ],
  "days": [
   {
@@ -61,6 +62,12 @@
    "nifty": "One scored: 68 right by the box only. The no-lean range 25,675–26,150 held (low 25,704, high 26,008), but Nifty closed 244 lower at 25,719, a full dayMove; the dip-buy fired on the opening candle near 25,900, never approached 26,150 and ended about 180 under, stop 29 away.",
    "bank": "One scored: 44 right by the box only. The range 63,550–65,000 held (low 63,833, high 64,492), but Bank Nifty closed 426 lower at 63,870; the buy fired on the 09:15 candle above 64,100, missed the 64,500 target by 8 points and ended about 230 under.",
    "change": "Entry triggers no longer count the 09:15 candle (first valid close is 09:30) and targets sit short of the wall (50 points Nifty, 100 Bank Nifty); Friday takes no lean after Nifty's full-dayMove fall, and no buying while Nifty's trend reads down."
+  },
+  {
+   "date": "11-Dec-2026",
+   "nifty": "One scored: 69 wrong. The range held (low 25,550, high 25,954) but Nifty opened 25,590, under the 25,675 trigger, so the conditional sell fired on a gap; price reversed 404 points and closed 25,922, stopping it above 25,850.",
+   "bank": "One scored: 45 right. The 63,400 floor held (low 63,440); the buy fired on the reclaim of 64,100 and reached the 64,400 target; Bank Nifty closed 683 higher at 64,553, above the 64,500 ceiling.",
+   "change": "A gap beyond a trigger no longer counts: a trade needs a 09:30-or-later 15-min reclaim; no conditional short after a full-dayMove fall; both Monday calls are no-lean dip-and-reclaim buys."
   }
  ]
 }
