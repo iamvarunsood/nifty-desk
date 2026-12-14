@@ -2,19 +2,13 @@
  "lessons": [
   "Range calls failed on trend days (3, 5, 6, 17, 30 Nov up; 23 Nov, 2–3 Dec down): walls stall price, not fence it. Never lean against the printed trend; when a wall breaks, sell or buy the retest.",
   "Flip-flopping lost money (17 Nov: 11 calls in a day; 25-26 Nov lean flipped up/down/up). One call per session, changed only when its stop is hit; at most one replacement, then stay out.",
-  "Stops 60-100 points away were hit by noise while direction was right. Size stops and range edges from dayMove (min_stop, min_half_range in desk_brief.py), never tighter; floors inside one dayMove of the close broke on 2 and 3 Dec.",
+  "Stops 60-100 points away were hit by noise while direction was right. Size stops and range edges from dayMove (min_stop, min_half_range in desk_brief.py), never tighter; floors inside one dayMove of the close broke on 2, 3 and 14 Dec.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
   "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
   "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait.",
   "Opening triggers lost on 10 and 11 Dec: the 09:15 buy and a gap-down sell both reversed. A gap through a trigger is not a trigger; trade only a 09:30-or-later 15-min reclaim. No conditional trade against a full-dayMove reversal."
  ],
  "days": [
-  {
-   "date": "27-Nov-2026",
-   "nifty": "Four scored: 54 wrong, 55 wrong, 56 right, 57 right. 54 leaned up off Thursday's close while the 5-day trend was flat and Friday opened 45 lower, so the lean never paid. 55 put its range edges 106 and 144 points from spot, half the 202-point minimum, and the floor broke within the hour.",
-   "bank": "Two scored: 31 right, 32 wrong. 32 called a no-lean range with the trend down on the day and the week, and its floor sat 396 points from spot, under the 497-point minimum; the 63,000 floor gave way by 42 points.",
-   "change": "Monday's Nifty call is a no-lean range with edges 257 and 293 points from spot; Bank Nifty leans down with the trend and gives no buy zone."
-  },
   {
    "date": "30-Nov-2026",
    "nifty": "Two scored: 58 wrong, 59 right. 58 was a no-lean range written at Friday's close with the 5-day trend flat; Monday turned into a 543-point trend day and the 25,900 ceiling broke at 13:14 before the 25,500–25,550 buy zone ever came, so the range could not hold.",
@@ -68,6 +62,12 @@
    "nifty": "One scored: 69 wrong. The range held (low 25,550, high 25,954) but Nifty opened 25,590, under the 25,675 trigger, so the conditional sell fired on a gap; price reversed 404 points and closed 25,922, stopping it above 25,850.",
    "bank": "One scored: 45 right. The 63,400 floor held (low 63,440); the buy fired on the reclaim of 64,100 and reached the 64,400 target; Bank Nifty closed 683 higher at 64,553, above the 64,500 ceiling.",
    "change": "A gap beyond a trigger no longer counts: a trade needs a 09:30-or-later 15-min reclaim; no conditional short after a full-dayMove fall; both Monday calls are no-lean dip-and-reclaim buys."
+  },
+  {
+   "date": "14-Dec-2026",
+   "nifty": "One scored: 70 right. The no-lean range 25,675–26,150 held all day (low 25,798, high 26,046); the dip to 25,800–25,850 came after lunch and the reclaim buy at 25,850 closed 36 higher at 25,886, 164 short of the 26,050 target.",
+   "bank": "Two scored: 46 wrong, 47 right. 46's 64,000 floor sat only 553 under the 64,553 close, inside one dayMove (607), and broke on a 783-point morning fall; the replacement range 63,400–64,450 held into a 64,236 close with no trade.",
+   "change": "Both floors move beyond one dayMove under the close (Nifty 25,600, 286 under; Bank Nifty 63,550, 686 under) and both Tuesday calls stay no-lean dip-and-reclaim buys."
   }
  ]
 }
