@@ -146,3 +146,4 @@
 11-Dec 19:31Z | data 11-Dec-2026 15:45 | spot 25921.8 | fetch refreshed | push PUSHED | weekend run on Friday close data; working dir already existed so synced instead of re-cloned
 12-Dec 06:31Z | data 11-Dec-2026 15:45 | spot 25921.8 | fetch refreshed (Saturday, chain unchanged) | push PUSHED | weekend: no new session, calls 70/46 kept
 14-Dec 03:53Z | data 11-Dec-2026 15:45 | spot 25921.8 | fetch stale (Actions fetch_nse.py failed 3/3 at Monday open) | push PUSHED | Monday 09:16 IST run on Friday close data; calls 70/46 kept unchanged; desk.json/index.html unchanged so only runlog committed
+14-Dec 04:50Z | data 14-Dec-2026 10:16 | spot 25943.05 | fetch refreshed | push PUSHED | intraday Monday run; calls 70/46 kept, invalidations untouched; Nifty option trade null (15-Dec spread credit ~9 under 15 floor); add_repo tool absent, synced existing clone
