@@ -151,3 +151,4 @@
 14-Dec 06:51Z | data 14-Dec-2026 12:16 | spot 25804 | fetch refreshed | push PUSHED | bank call 46 stopped at 64,000, call 47 no-lean range opened
 14-Dec 07:49Z | data 14-Dec-2026 13:16 | spot 25863.55 | fetch refreshed | push PUSHED | ok
 14-Dec 08:48Z | data 14-Dec-2026 14:15 | spot 25827 | fetch refreshed | push PUSHED | intraday, call 70 and 47 kept
+14-Dec 09:48Z | data 14-Dec-2026 15:15 | spot 25853.9 | fetch refreshed | push PUSHED | intraday, calls 70 and 47 kept; add_repo tool absent, repo already attached
