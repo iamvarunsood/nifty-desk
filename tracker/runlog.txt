@@ -153,3 +153,4 @@
 14-Dec 08:48Z | data 14-Dec-2026 14:15 | spot 25827 | fetch refreshed | push PUSHED | intraday, call 70 and 47 kept
 14-Dec 09:48Z | data 14-Dec-2026 15:15 | spot 25853.9 | fetch refreshed | push PUSHED | intraday, calls 70 and 47 kept; add_repo tool absent, repo already attached
 14-Dec 10:15Z | data 14-Dec-2026 15:40 | spot 25885.85 | fetch refreshed | push PUSHED | close run: 70 right, 47 right; calls 71 and 48 opened; artifact v113; add_repo tool absent, repo already attached
+15-Dec 03:48Z | data 15-Dec-2026 09:15 | spot 26003.5 | fetch refreshed | push PUSHED | intraday, calls 71 and 48 kept; spread premiums are Monday's close (strikes not in brief.json); rm -rf of repo folder blocked, used clean existing checkout; add_repo tool absent
