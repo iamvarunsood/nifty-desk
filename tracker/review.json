@@ -2,19 +2,13 @@
  "lessons": [
   "Range calls failed on trend days (3, 5, 6, 17, 30 Nov up; 23 Nov, 2–3 Dec down): walls stall price, not fence it. Never lean against the printed trend; when a wall breaks, sell or buy the retest.",
   "Flip-flopping lost money (17 Nov: 11 calls in a day; 25-26 Nov lean flipped up/down/up). One call per session, changed only when its stop is hit; at most one replacement, then stay out.",
-  "Stops 60-100 points away were noise. Size stops and edges from min_stop and min_half_range, never tighter. Put BOTH range edges over one dayMove from the close: nearer floors broke on 2, 3, 14 Dec, a nearer ceiling on 15 Dec.",
+  "Stops 60-100 points away were noise; size them from min_stop and min_half_range. Put BOTH range edges over one dayMove from the close, 1.5 on Bank Nifty: nearer edges broke 2, 3, 14, 15 Dec; Bank's 1.17 broke 16 Dec.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
   "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
   "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait.",
   "Opening triggers lost on 10 and 11 Dec: the 09:15 buy and a gap-down sell both reversed. A gap through a trigger is not a trigger; trade only a 09:30-or-later 15-min reclaim. No conditional trade against a full-dayMove reversal."
  ],
  "days": [
-  {
-   "date": "01-Dec-2026",
-   "nifty": "One scored: 60 wrong. 60 leaned up at Monday's close after a 543-point day; Tuesday opened 118 lower, never built on the 26,050 reclaim and closed 258 down at 25,893, under the 25,950 floor, so the lean never paid though the 25,850 stop held.",
-   "bank": "One scored: 35 wrong. 35 leaned up at Monday's close after a 1,746-point day; Tuesday opened 426 lower, never closed back above 64,500 and ended 619 down at 64,168, under the 64,250 floor, so the lean never paid though the 64,000 stop held by 15.",
-   "change": "Wednesday's calls take no lean on either index: a range with a level each way, and a lean only after a 15-min close beyond one of them."
-  },
   {
    "date": "02-Dec-2026",
    "nifty": "Two scored: 61 wrong, 62 wrong. 61 was a no-lean range whose 25,600 floor broke in the first hour after a 93-point gap down. 62 leaned down at 11:15 after a 301-point fall, 46 points off the day's low; it dipped only 56 more to 25,537 (65 needed) and max pain at 25,700 pulled price back to 25,670, so the lean never paid.",
@@ -68,6 +62,12 @@
    "nifty": "One scored: 71 right. The no-lean range 25,600–26,150 held (low 25,815, high 26,050); the 25,700–25,750 buying area was never reached, 65 points away at the low, so no trade and no money made.",
    "bank": "One scored: 48 wrong. The 64,800 ceiling sat 564 above the 64,236 close, inside one dayMove, and the day's high of 64,843 went through it; whether a 15-min candle closed above is not visible in the feed, so it is scored on the high. The dip-buy at 64,000 ended about 80 ahead, short of 64,400.",
    "change": "Both edges, ceiling as well as floor, now sit more than one dayMove from the close (Bank Nifty 63,400–64,900, Nifty 25,600–26,150), and Nifty's buying area moves up 25 points to 25,725–25,775."
+  },
+  {
+   "date": "16-Dec-2026",
+   "nifty": "One scored: 72 right by the box only. The no-lean range 25,600–26,150 held (low 25,637, high 25,880), but Nifty closed 234 lower at 25,667, a full dayMove. The dip-buy was put on hold at 10:15 when the trend turned down; taken as written, above 25,775 near 11:15, it would have ended about 108 under.",
+   "bank": "Two scored: 49 wrong, 50 right. 49's 63,400 floor sat 682 under the 64,082 close, 1.17 dayMoves, and broke within the first hour of a 1,011-point fall to 63,071; the trend had read flat the night before. The replacement range 62,750–64,050 held into a 63,251 close with no trade.",
+   "change": "Bank Nifty's edges widen to 1.5 dayMoves from the close (62,350–64,150), though even that would not have held 49's floor; both Thursday calls carry no conditional trade, since both indices just fell a full dayMove and the trend bars buying."
   }
  ]
 }
