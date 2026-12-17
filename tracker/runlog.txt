@@ -171,3 +171,4 @@
 16-Dec 10:12Z | data 16-Dec-2026 15:39 | spot 25666.7 | fetch refreshed | push PUSHED | close run: 72 and 50 right on range only, 73 and 51 opened; rm -rf of repo folder blocked by safety check, used clean existing checkout; add_repo tool absent
 17-Dec 03:48Z | data 17-Dec-2026 09:16 | spot 25526.3 | fetch refreshed | push PUSHED | calls 73 and 51 kept; rm -rf of repo folder blocked by safety check, used clean existing checkout; add_repo tool absent
 17-Dec 04:47Z | data 17-Dec-2026 10:15 | spot 25512.45 | fetch refreshed | push PUSHED | calls 73 and 51 kept; rm -rf of repo folder blocked by safety check, used clean existing checkout; add_repo tool absent
+17-Dec 05:51Z | data 17-Dec-2026 11:19 | spot 25568.6 | fetch refreshed | push PUSHED | first dispatch blocked by a sandbox check on the re-clone delete; re-dispatched OK
