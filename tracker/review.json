@@ -10,12 +10,6 @@
  ],
  "days": [
   {
-   "date": "02-Dec-2026",
-   "nifty": "Two scored: 61 wrong, 62 wrong. 61 was a no-lean range whose 25,600 floor broke in the first hour after a 93-point gap down. 62 leaned down at 11:15 after a 301-point fall, 46 points off the day's low; it dipped only 56 more to 25,537 (65 needed) and max pain at 25,700 pulled price back to 25,670, so the lean never paid.",
-   "bank": "Two scored: 36 wrong, 37 wrong. 36's 63,600 floor broke in the first hour after a 212-point gap down. 37 leaned down at 10:15 after a 789-point fall, 12 points off the low; it dipped 140 more (162 needed) and closed 407 higher at 63,786, so the lean never paid.",
-   "change": "Thursday's calls take no lean and no trade inside the range; a lean comes only after a 15-min close beyond a level, and never once the day has already moved a full dayMove in that direction."
-  },
-  {
    "date": "03-Dec-2026",
    "nifty": "One scored: 63 right. The no-lean range 25,450–25,900 held all day (low 25,481, high 25,820); Nifty closed 22 lower at 25,648 and no trade was triggered.",
    "bank": "One scored: 38 wrong. The no-lean range 63,200–64,400 broke at the floor: Bank Nifty opened 242 higher at 64,028 then fell 1,163 to 62,924, nearly two dayMoves, with the multi-day trend down; the floor sat 586 under the close, inside one dayMove, so a normal down day broke it, and the sell-the-bounce came only in the last hour.",
@@ -68,6 +62,12 @@
    "nifty": "One scored: 72 right by the box only. The no-lean range 25,600–26,150 held (low 25,637, high 25,880), but Nifty closed 234 lower at 25,667, a full dayMove. The dip-buy was put on hold at 10:15 when the trend turned down; taken as written, above 25,775 near 11:15, it would have ended about 108 under.",
    "bank": "Two scored: 49 wrong, 50 right. 49's 63,400 floor sat 682 under the 64,082 close, 1.17 dayMoves, and broke within the first hour of a 1,011-point fall to 63,071; the trend had read flat the night before. The replacement range 62,750–64,050 held into a 63,251 close with no trade.",
    "change": "Bank Nifty's edges widen to 1.5 dayMoves from the close (62,350–64,150), though even that would not have held 49's floor; both Thursday calls carry no conditional trade, since both indices just fell a full dayMove and the trend bars buying."
+  },
+  {
+   "date": "17-Dec-2026",
+   "nifty": "One scored: 73 right by the box only. The no-lean range 25,400–25,950 held (low 25,456, high 25,680); Nifty closed 7 lower at 25,660 after recovering 204 from the low. No trade, so no money made.",
+   "bank": "One scored: 51 right by the box only. The no-lean range 62,350–64,150 held (low 62,860, high 63,703); Bank Nifty closed 329 higher at 63,580. Standing aside avoided a late short but also missed the 720-point recovery.",
+   "change": "Nifty's Friday call adds one trade with the five-day down trend, selling a failed bounce at 25,800–25,850; Bank Nifty stays no-trade because its trend allows no side, with edges reset to 1.5 dayMoves from the new close (62,700–64,450)."
   }
  ]
 }
