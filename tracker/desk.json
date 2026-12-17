@@ -1,15 +1,15 @@
 {
  "current": {
-  "written": "17-Dec-2026 13:15",
+  "written": "17-Dec-2026 14:16",
   "for": "Rest of Thursday 17-Dec-2026 (weekly expiry 22-Dec)",
   "stance": "Range 25,400–25,950 for the rest of Thursday, no lean, no trade after Wednesday's full-day fall.",
   "lines": [
-   "Nifty is 25,616, down 51: 216 above the 25,400 edge, 334 below 25,950. Multi-day reads down, today mixed. Call 73 stands.",
-   "Today's range is 25,456–25,665, so the stop is untouched. Price has bounced 160 from the low.",
-   "Ceiling (22-Dec): 26,000 CE holds 209K, up 42K. The nearer lid is 25,800 CE at 193K, up 43K.",
-   "Floor (22-Dec): 25,500 PE holds 153K, up 72K, the day's biggest put addition. 25,600 PE is next at 123K, up 68K.",
-   "Calls lead again: call OI is up 456K against 400K for puts. PCR 0.66, max pain 25,700. Next expiry (29-Dec): 25,500 PE 125K, 26,000 CE 153K.",
-   "The 25,600 straddle at 301 implies ±256 by 22-Dec. ATM IV is 12.8 call, 12.3 put: no fear premium in puts. VIX 14.4. No futures print."
+   "Nifty is 25,659, down 7: 259 above the 25,400 edge, 291 below 25,950. Multi-day reads down, today mixed. Call 73 stands.",
+   "Today's range is 25,456–25,665, so the stop is untouched. Price has bounced 203 from the low and sits near the day's high.",
+   "Ceiling (22-Dec): 26,000 CE holds 207K, up 40K. The nearer lid is 25,800 CE at 190K, up 39K. The biggest call is 27,000 at 221K.",
+   "Floor (22-Dec): 25,500 PE holds 164K, up 82K, the day's biggest put addition. 25,600 PE is next at 124K, up 70K.",
+   "Writing is now almost even: call OI up 417K, put OI up 396K. PCR 0.68, max pain 25,700. Next expiry (29-Dec): 25,500 PE 125K, 26,000 CE 152K.",
+   "The 25,650 straddle at 296 implies ±252 by 22-Dec. ATM IV is 13.4 call, 11.4 put: no fear premium in puts. VIX 14.1. No futures print."
   ],
   "plan": [
    {
@@ -22,7 +22,7 @@
    },
    {
     "label": "Target",
-    "text": "None, as there is no trade. Watch 25,800 above, where calls hold 193K, and 25,400 below."
+    "text": "None, as there is no trade. Watch 25,800 above, where calls hold 190K, and 25,400 below."
    },
    {
     "label": "Invalidation",
@@ -30,14 +30,14 @@
    },
    {
     "label": "Structure",
-    "text": "None. Selling the 25,400 PE (≈57) is a bet against the down trend. A call spread is a short taken after a full day's fall."
+    "text": "None. Selling the 25,400 PE (≈45) is a bet against the down trend. A call spread is a short taken after a full day's fall."
    },
    {
     "label": "Avoid",
-    "text": "Buying the 160-point bounce. Selling ahead of a 25,400 break. Naked strikes."
+    "text": "Buying the 203-point bounce. Selling ahead of a 25,400 break. Naked strikes."
    }
   ],
-  "risk": "No position, so nothing at risk. The 25,400 edge is 216 points away, less than one normal day's move (232), so it could still break. Paper."
+  "risk": "No position, so nothing at risk. Both edges are now more than one normal day's move (228) away, but the last hour can still move fast. Paper."
  },
  "calls": [
   {
@@ -846,20 +846,20 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "17-Dec-2026 13:15",
+  "written": "17-Dec-2026 14:16",
   "for": "Thursday 17 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty is at 25,616, down 51 today and well off its low. But it fell 234 on Wednesday and the week is weak, so wait.",
+  "headline": "Nifty has recovered to 25,659, almost flat today. But it fell 234 on Wednesday and the week is weak, so wait.",
   "do": "Do nothing today while Nifty is between 25,400 and 25,950. If a 15-minute candle closes outside, hold off and wait for Friday's plan after 3:30 pm.",
   "dont": "Don't buy because it has bounced since morning. Don't sell either; joining in after a fall this big has lost money before.",
   "stop": "A 15-minute candle closing below 25,400 or above 25,950 means stay out until Friday.",
   "trade": null,
   "why": [
-   "The price is about 200 points below its average of the last five days. That is a falling market, and we don't buy those.",
+   "The price is about 160 points below its average of the last five days. That is a falling market, and we don't buy those.",
    "Big traders hold about 1.9 lakh bets that it won't rise above 25,800. That puts a lid above the price.",
-   "Big traders hold about 1.5 lakh bets that it won't fall below 25,500. That is a cushion, but not enough to buy on.",
-   "It is 216 points above 25,400, the level that ends today's plan. That is less than one normal day's move, so be patient."
+   "Big traders hold about 1.6 lakh bets that it won't fall below 25,500. That is a cushion, but not enough to buy on.",
+   "It has climbed about 200 points from this morning's low. One bounce doesn't end a fall, so be patient."
   ],
   "risk": "No trade means ₹0 at risk, and the most you can lose by staying out is ₹0. Keep paper-trading for two weeks before using real money.",
   "glossary": [
@@ -903,21 +903,21 @@
  },
  "bank": {
   "current": {
-   "written": "17-Dec-2026 13:15",
+   "written": "17-Dec-2026 14:16",
    "for": "Rest of Thursday 17-Dec-2026 (monthly expiry 29-Dec)",
    "stance": "Range 62,350–64,150 for the rest of Thursday, no lean, no trade after Wednesday's 831-point fall.",
    "lines": [
-    "Bank Nifty is 63,464, up 213: 1,114 above the 62,350 edge, 686 below 64,150. Multi-day reads down, today up. Call 51 stands.",
-    "Today's range is 62,860–63,588, so the stop is untouched. Price has bounced 603 from the low, but the trend allows no lean either way.",
-    "Ceiling (29-Dec): the biggest call is 66,000 at 63.9K, then 65,000 at 50.7K. The nearer lid is 64,000 at 38.3K. All three eased slightly today.",
-    "Floor (29-Dec): 63,000 PE holds 26.5K, up 4.0K. The biggest addition is 63,500 PE, up 4.7K. The biggest put is 60,000 at 28.1K.",
-    "Put OI is up 20.5K against 8.0K for calls. PCR 0.80, max pain 63,900.",
-    "The 63,500 straddle at 1,510 implies ±1,283 by 29-Dec. ATM IV is 17.4 call, 15.5 put. January's biggest put is 60,000 at 7.2K. No futures print."
+    "Bank Nifty is 63,648, up 397: 1,298 above the 62,350 edge, 502 below 64,150. Multi-day reads down, today up. Call 51 stands.",
+    "Today's range is 62,860–63,673, so the stop is untouched. Price has bounced 787 from the low, but the trend allows no lean either way.",
+    "Ceiling (29-Dec): the biggest call is 66,000 at 64.1K, then 65,000 at 49.7K. The nearer lid is 64,000 at 37.7K, down 1.3K.",
+    "Floor (29-Dec): 63,000 PE holds 26.7K, up 4.3K. The biggest addition is 63,500 PE, up 5.5K. The biggest put is 60,000 at 28.5K.",
+    "Put OI is up 25.9K against 0.7K for calls. PCR 0.81, max pain 63,900.",
+    "The 63,600 straddle at 1,487 implies ±1,264 by 29-Dec. ATM IV is 17.0 call, 15.3 put. January's biggest put is 60,000 at 7.2K. No futures print."
    ],
    "plan": [
     {
      "label": "Buy zone",
-     "text": "None. The five-day trend is down and today's bounce is not enough to lean on."
+     "text": "None. The five-day trend is down, and buying after a 787-point bounce is chasing."
     },
     {
      "label": "Sell zone",
@@ -937,26 +937,26 @@
     },
     {
      "label": "Avoid",
-     "text": "Buying the 603-point bounce off the low. Selling against it. Naked strikes."
+     "text": "Buying the 787-point bounce off the low. Selling against it. Naked strikes."
     }
    ],
-   "risk": "No position, so nothing at risk. The nearer edge, 64,150, is 686 points away, a little more than a normal day's move of 574. Paper."
+   "risk": "No position, so nothing at risk. The nearer edge, 64,150, is 502 points away, less than one normal day's move (566), so it could still break. Paper."
   },
   "simple": {
-   "written": "17-Dec-2026 13:15",
+   "written": "17-Dec-2026 14:16",
    "for": "Thursday 17 Dec",
    "light": "amber",
    "lightLabel": "Wait, no trade today",
-   "headline": "Bank Nifty fell early, then recovered to 63,464, up 213. Let it settle after Wednesday's 831-point fall; no buying and no selling.",
+   "headline": "Bank Nifty fell early, then recovered to 63,648, up 397. Let it settle after Wednesday's 831-point fall; no buying and no selling.",
    "do": "Do nothing today while Bank Nifty is between 62,350 and 64,150. If a 15-minute candle closes outside, hold off and wait for Friday's plan after 3:30 pm.",
-   "dont": "Don't buy just because it bounced this morning. Don't sell either; Wednesday's fall was already much bigger than a normal day's.",
+   "dont": "Don't buy now; it has already run up a long way since morning. Don't sell either; Wednesday's fall was already much bigger than a normal day's.",
    "stop": "A 15-minute candle closing below 62,350 or above 64,150 means stay out until Friday.",
    "trade": null,
    "why": [
-    "It has bounced about 600 points from this morning's low. One bounce doesn't end a fall, so we don't buy it yet.",
-    "The price is still about 530 points below its average of the last five days. That is a weak market.",
+    "It has bounced about 790 points from this morning's low. That is more than a normal day's move, so buying now is late.",
+    "The price is still about 350 points below its average of the last five days. That is a weak market.",
     "Big traders hold about 38,000 bets that it won't go above 64,000. That is a lid not far above the price.",
-    "Big traders added about 4,000 bets today that it won't fall below 63,000. That is a helpful sign, but not enough to buy on."
+    "Big traders added about 5,500 bets today that it won't fall below 63,500. That is a helpful sign, but not enough to buy on."
    ],
    "risk": "No trade means ₹0 at risk, and the most you can lose by staying out is ₹0. Keep paper-trading for two weeks before using real money.",
    "glossary": [
