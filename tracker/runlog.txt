@@ -180,3 +180,4 @@
 18-Dec 03:48Z | data 18-Dec-2026 09:16 | spot 25651 | fetch refreshed | push PUSHED | intraday, calls 74/52 kept; repo dir reused (rm -rf blocked)
 18-Dec 04:54Z | data 18-Dec-2026 09:16 | spot 25651 | fetch stale | push NOCHANGE | NSE fetch workflow failed; calls 74/52 kept, nothing to rebuild
 18-Dec 05:52Z | data 18-Dec-2026 11:20 | spot 25,767 | fetch refreshed | push PUSHED | intraday; Nifty sell on hold (trend flat)
+18-Dec 06:48Z | data 18-Dec-2026 12:15 | spot 25,729 | fetch refreshed | push PUSHED | intraday, calls 74/52 kept
