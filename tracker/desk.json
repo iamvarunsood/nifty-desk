@@ -1,20 +1,20 @@
 {
  "current": {
-  "written": "21-Dec-2026 11:19",
+  "written": "21-Dec-2026 12:17",
   "for": "Rest of Monday 21-Dec-2026 (weekly expiry 22-Dec)",
-  "stance": "Range 25,550–26,100 for the rest of Monday, no lean, no trade. Call 75 stands; its floor held by one point.",
+  "stance": "Range 25,550–26,100 for the rest of Monday, no lean, no trade. Call 75 stands, with price 27 above its floor.",
   "lines": [
-   "Nifty 25,614, 64 above the 25,550 floor after a 25,551 low. No stop hit. Multi-day down, today down. Lean allowed is down, but one call per session stands.",
-   "Ceiling (22-Dec): 26,000 CE is the biggest wall at 3.53 lakh. Closer in, 25,600 CE holds 3.47 lakh, with 2.87 lakh added today.",
-   "Floor (22-Dec): 25,600 PE holds 3.35 lakh, up 1.93 lakh. 25,500 PE holds 2.59 lakh. Near spot, call writing of 18.7 lakh still beats puts at 6.0 lakh.",
-   "PCR 0.65, up from 0.61 an hour ago. Max pain 25,600, almost exactly where price is.",
-   "Next expiry (29-Dec): 26,000 CE 1.75 lakh, 25,500 PE 1.24 lakh, PCR 0.95, max pain 25,700.",
-   "The 25,600 straddle at 166 implies about ±141 by Tuesday. VIX 13.9, up 3.5%. ATM IV: calls 15.9, puts 15.1. No futures print."
+   "Nifty 25,577, 27 above the 25,550 floor; the low is still 25,551. No stop hit. Multi-day down, today down. Lean allowed is down, but one call per session stands.",
+   "Ceiling (22-Dec): 25,600 CE is now the biggest wall at 4.40 lakh, with 3.80 lakh added today. 26,000 CE holds 3.42 lakh.",
+   "Floor (22-Dec): 25,500 PE holds 2.67 lakh, up 1.24 lakh. Near spot, call writing of 19.9 lakh beats puts at 5.9 lakh.",
+   "PCR 0.62, down from 0.65 an hour ago. Max pain 25,600, 23 above price.",
+   "Next expiry (29-Dec): 26,000 CE 1.82 lakh, 25,500 PE 1.25 lakh, PCR 0.91, max pain 25,700.",
+   "The 25,600 straddle at 162.5 implies about ±138 by Tuesday. VIX 13.9, up 3.5%. ATM IV: calls 15.0, puts 15.1. No futures print."
   ],
   "plan": [
    {
     "label": "Buy zone",
-    "text": "None. The trend points down, so no buying just because the floor held once."
+    "text": "None. The trend points down, so no buying just because the floor is close."
    },
    {
     "label": "Sell zone",
@@ -34,10 +34,10 @@
    },
    {
     "label": "Avoid",
-    "text": "Buying the one-point hold at 25,550. Selling a break in a hurry. Naked strikes, with expiry tomorrow."
+    "text": "Buying at the floor. Selling a break in a hurry. Naked strikes, with expiry tomorrow."
    }
   ],
-  "risk": "No position, so ₹0 at risk. The range call can still fail: the floor is 64 points away and call writers outnumber put writers three to one. Paper."
+  "risk": "No position, so ₹0 at risk. The range call can easily fail: the floor is 27 points away and call writers outnumber put writers three to one. Paper."
  },
  "calls": [
   {
@@ -868,20 +868,20 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "21-Dec-2026 11:19",
+  "written": "21-Dec-2026 12:17",
   "for": "Monday 21 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty fell to 25,551, one point above the bottom of our range, then recovered to 25,614. The plan survives, so we keep waiting.",
+  "headline": "Nifty has slipped to 25,577, just 27 points above the bottom of our range. The plan is alive but close to failing, so we wait.",
   "do": "Do nothing. Watch 25,550: if a 15-minute candle closes below it, today's plan was wrong and we stay out until Tuesday.",
-  "dont": "Don't buy just because the floor held once; the trend is down. Don't rush to sell a break either.",
+  "dont": "Don't buy just because the price is near the floor; the trend is down. Don't rush to sell a break either.",
   "stop": "A 15-minute candle closing below 25,550 or above 26,100 means stay out until Tuesday.",
   "trade": null,
   "why": [
-   "Nifty is about 170 points below its five-day average of 25,784. The market is weak, so buying the fall is a poor bet.",
-   "Big traders hold about 3.5 lakh bets that it won't rise above 25,600. Most were placed this morning, so bounces may struggle.",
-   "Big traders also hold about 3.3 lakh bets that it won't fall below 25,600. The two sides are fighting over this level.",
-   "Our floor is only 64 points away. That is a small move for Nifty, which is why we hold no trade."
+   "Nifty is about 207 points below its five-day average of 25,784. The market is weak, so buying the fall is a poor bet.",
+   "Big traders hold about 4.4 lakh bets that it won't rise above 25,600. Most were placed today, so bounces may struggle.",
+   "Big traders also hold about 2.7 lakh bets that it won't fall below 25,500. That is the next cushion, just under our floor.",
+   "Our floor is only 27 points away. Nifty can move that much in minutes, which is why we hold no trade."
   ],
   "risk": "No trade, so the most you can lose is ₹0. Today's range could still turn out wrong. Keep paper-trading for two weeks before using real money.",
   "glossary": [
@@ -925,21 +925,21 @@
  },
  "bank": {
   "current": {
-   "written": "21-Dec-2026 11:19",
+   "written": "21-Dec-2026 12:17",
    "for": "Rest of Monday 21-Dec-2026 (monthly expiry 29-Dec)",
    "stance": "Out until Tuesday's call: the 63,150–64,850 range broke at its floor. No lean, no trade, no replacement.",
    "lines": [
-    "The 63,150 floor broke: the low is 63,113, 37 below it. Price is back at 63,194. Multi-day down, today down. Call 53 is scored wrong.",
-    "It is down 715 from Friday's 63,910 close, about 1.3 times the 552 dayMove. Selling this late has lost before.",
-    "Ceiling (29-Dec): 66,000 CE holds 65.8K and 65,000 CE 54.1K. 63,500 CE added the most calls, 12.7K.",
-    "Floor (29-Dec): 63,000 PE holds 29.4K, up only 844. Near spot, 70.2K calls were written against 10.4K puts.",
-    "PCR 0.81, max pain 63,600, down from 63,700 an hour ago. January PCR 1.11, max pain 63,500.",
-    "The 63,200 straddle at 1,199 implies about ±1,019 by 29-Dec. ATM IV: calls 16.5, puts 15.8. No futures print."
+    "Bank Nifty 63,128, 22 below the broken 63,150 floor, after a new low of 63,105. Multi-day down, today down. Call 53 is already scored wrong.",
+    "It is down 782 from Friday's 63,910 close, about 1.4 times the 551 dayMove. Selling this late has lost before.",
+    "Ceiling (29-Dec): 66,000 CE holds 64.8K and 65,000 CE 54.3K. 63,500 CE added the most calls, 14.2K.",
+    "Floor (29-Dec): 63,000 PE holds 29.4K, up only 926. Near spot, 79.4K calls were written against 12.2K puts.",
+    "PCR 0.81, max pain 63,500, down from 63,600 an hour ago. January PCR 1.09, max pain 63,500.",
+    "The 63,100 straddle at 1,200 implies about ±1,020 by 29-Dec. ATM IV: calls 16.1, puts 16.0. No futures print."
    ],
    "plan": [
     {
      "label": "Buy zone",
-     "text": "None. The trend points down and the floor has already given way once."
+     "text": "None. The trend points down and the floor has given way."
     },
     {
      "label": "Sell zone",
@@ -951,7 +951,7 @@
     },
     {
      "label": "Invalidation",
-     "text": "Already hit: 63,150 was broken at 63,113. The call said out until Tuesday, so no replacement opens today."
+     "text": "Already hit: 63,150 broke this morning. The call said out until Tuesday, so no replacement opens today."
     },
     {
      "label": "Structure",
@@ -959,25 +959,25 @@
     },
     {
      "label": "Avoid",
-     "text": "Selling after a 715-point fall. Buying because price is back over 63,150. Naked strikes."
+     "text": "Selling after a 782-point fall. Buying because 63,000 is close. Naked strikes."
     }
    ],
    "risk": "No position, so ₹0 at risk. The call was still wrong: the floor sat 1.5 dayMoves below Friday's close and did not hold. Paper."
   },
   "simple": {
-   "written": "21-Dec-2026 11:19",
+   "written": "21-Dec-2026 12:17",
    "for": "Monday 21 Dec",
    "light": "red",
    "lightLabel": "Stay out until Tuesday",
-   "headline": "Bank Nifty fell through the bottom of our range, so today's plan was wrong. We had no trade, and we are out until tomorrow.",
+   "headline": "Bank Nifty broke the bottom of our range and is still under it at 63,128. Today's plan was wrong, and we are out until tomorrow.",
    "do": "Do nothing for the rest of today, even if the price moves back above 63,150. Wait for Tuesday's plan after the market closes.",
-   "dont": "Don't buy because it looks cheap; the trend is down. Don't sell now either, as it has already fallen 715 points.",
-   "stop": "Already hit: the price went to 63,113, below our 63,150 line. Stay out until Tuesday.",
+   "dont": "Don't buy because it looks cheap; the trend is down. Don't sell now either, as it has already fallen 782 points.",
+   "stop": "Already hit: the price has been as low as 63,105, below our 63,150 line. Stay out until Tuesday.",
    "trade": null,
    "why": [
-    "The price fell to 63,113, which is 37 points under our floor. When the floor breaks, we stop and admit it.",
-    "It has already fallen 715 points, more than a normal day's 552. Joining this late has lost us money before.",
-    "Big traders placed about 70,000 fresh bets near the price that it won't rise. That weighs on any bounce.",
+    "The price has fallen as low as 63,105, which is 45 points under our floor. When the floor breaks, we stop and admit it.",
+    "It has already fallen 782 points, more than a normal day's 551. Joining this late has lost us money before.",
+    "Big traders placed about 79,000 fresh bets near the price that it won't rise. That weighs on any bounce.",
     "Big traders hold about 29,000 bets that it won't fall below 63,000. That is the next cushion, but few were added today."
    ],
    "risk": "No trade, so the most you can lose is ₹0. Being wrong cost nothing only because we stood aside. Keep paper-trading for two weeks before using real money.",
