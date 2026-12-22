@@ -2,19 +2,13 @@
  "lessons": [
   "Range calls failed on trend days (3, 5, 6, 17, 30 Nov up; 23 Nov, 2–3 Dec down): walls stall price, not fence it. Never lean against the printed trend; when a wall breaks, sell or buy the retest.",
   "Flip-flopping lost money (17 Nov: 11 calls in a day; 25-26 Nov lean flipped up/down/up). One call per session, changed only when its stop is hit; at most one replacement, then stay out.",
-  "Stops 60-100 points away were noise; use min_stop and min_half_range. Range edges go 1.3 dayMoves from the close on Nifty, 1.7 on Bank Nifty: 1.2 and 1.5 broke 21 Dec. A wide box holding proves nothing.",
+  "Stops 60-100 points away were noise; use min_stop and min_half_range. Range edges go 1.3 dayMoves from the close on Nifty, 1.7 on Bank Nifty, plus 0.5 more on the trend side: trend-side floors broke 21 and 22 Dec. A wide box holding proves nothing.",
   "'Right on the box only' flattered the record. A call with a lean is right only if the lean paid.",
   "Overnight leans lost on 27 Nov, 30 Nov and 1 Dec: the next open went against them. A close-run call takes no lean; it names a level each way and leans only after a 15-min close beyond one.",
   "Chasing lost: 60/35 leaned up after a 543-point day, 62/37 down after a 790-point morning fall, 41 up after an 843-point Friday; all stalled. Never lean where the day or the previous session already moved a full dayMove; call the range or wait.",
   "Opening triggers lost on 10 and 11 Dec: the 09:15 buy and a gap-down sell both reversed. A gap through a trigger is not a trigger; trade only a 09:30-or-later 15-min reclaim. No conditional trade against a full-dayMove reversal."
  ],
  "days": [
-  {
-   "date": "08-Dec-2026",
-   "nifty": "One scored: 66 right. The no-lean range 25,675–26,150 held all day (low 25,874, high 26,142, 8 under the ceiling); Nifty closed 10 higher at 25,931 and the dip to 25,800–25,850 never came, so no trade was triggered.",
-   "bank": "One scored: 42 right. The no-lean range 63,650–64,800 held all day (low 64,098, high 64,709); Bank Nifty closed 99 lower at 64,167 after a 611-point afternoon slide, and 64,400 was never reclaimed, so no trade was triggered.",
-   "change": "Bank Nifty's floor goes to 63,550, beyond one dayMove (583) under the close, instead of 63,650 inside it; Nifty keeps the no-lean dip-and-reclaim shape that held."
-  },
   {
    "date": "09-Dec-2026",
    "nifty": "One scored: 67 right. The no-lean range 25,675–26,150 held all day (low 25,840, high 26,042); Nifty closed 28 higher at 25,963, its third higher close in a row; the dip to 25,850–25,900 came and price closed back above 25,900, 187 short of the 26,150 target.",
@@ -68,6 +62,12 @@
    "nifty": "One scored: 75 wrong. The 25,550 floor broke (low 25,533, close 25,554). It was set 258 under Friday's 15:40 print of 25,808, but the official close was 25,729, so the real cushion was 179, only 0.8 of a dayMove. No trade, ₹0.",
    "bank": "One scored: 53 wrong. The 63,150 floor broke by 11:19 and price fell to 62,876, closing near 62,923. The floor was 1.5 dayMoves under Friday's print; the fall ran about 2. A flat trend reading the night before gave no warning, as with call 49 on 16 Dec. No trade, ₹0.",
    "change": "Edges widen to 1.3 dayMoves on Nifty (25,250–25,850) and 1.7 on Bank Nifty (62,000–63,850), leaving room for the official close to differ from the 15:40 print. No trade on either after a fall this size."
+  },
+  {
+   "date": "22-Dec-2026",
+   "nifty": "One scored: 76 wrong. The 25,250 floor broke by 2 points (low 25,248) on a 362-point fall in a down trend; Nifty closed 25,446. The floor sat 1.3 dayMoves away on the trend side and still was not enough. No trade, ₹0.",
+   "bank": "One scored: 54 wrong. The 62,000 floor broke, low 61,823, on a 1,231-point swing in a down trend; close 62,707. A 1.7-dayMove floor on the trend side broke for the second day running. No trade, ₹0.",
+   "change": "The trend-side edge moves 0.5 dayMove further out: Nifty 25,050–25,750 (1.8 down, 1.3 up), Bank Nifty 61,500–63,600 (2.2 down, 1.7 up). Still no lean or trade after a full-dayMove day."
   }
  ]
 }
