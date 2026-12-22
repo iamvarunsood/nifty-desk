@@ -198,3 +198,4 @@
 22-Dec 05:48Z | data 22-Dec-2026 11:15 | spot 25418.85 | fetch refreshed | push PUSHED | intraday; calls 76/54 kept open
 22-Dec 06:47Z | data 22-Dec-2026 12:16 | spot 25,342 | fetch refreshed | push PUSHED | clone dir reused (rm blocked), fetched+reset instead
 22-Dec 07:48Z | data 22-Dec-2026 13:16 | spot 25,278 | fetch refreshed | push PUSHED | calls 76 and 54 stopped (floors broke), no replacement, red
+22-Dec 08:47Z | data 22-Dec-2026 14:16 | spot 25,365 | fetch refreshed | push PUSHED | intraday, both calls already stopped, red/no trade kept
