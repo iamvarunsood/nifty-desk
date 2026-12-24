@@ -213,3 +213,4 @@
 24-Dec 04:47Z | data 24-Dec-2026 10:16 | spot 25339 | fetch refreshed | push PUSHED | intraday, calls 78/56 held
 24-Dec 05:47Z | data 24-Dec-2026 11:16 | spot 25,345 | fetch refreshed | push PUSHED | repo dir reused (rm blocked)
 24-Dec 06:47Z | data 24-Dec-2026 12:15 | spot 25,330 | fetch refreshed | push PUSHED | old checkout reused (rm -rf blocked)
+24-Dec 07:48Z | data 24-Dec-2026 13:15 | spot 25304 | fetch refreshed | push PUSHED | clone dir could not be wiped, used fetch+reset
