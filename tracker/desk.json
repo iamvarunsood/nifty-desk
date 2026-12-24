@@ -1,14 +1,14 @@
 {
  "current": {
-  "written": "24-Dec-2026 10:16",
+  "written": "24-Dec-2026 11:16",
   "for": "Rest of Thursday 24-Dec-2026 (weekly expiry 29-Dec; Friday is a holiday)",
   "stance": "Call 78 holds: Nifty stays between 25,150 and 25,800 today, no lean, no trade. Trend down; today down.",
   "lines": [
-   "Spot 25,339, at the day's low and 189 above the 25,150 stop; 461 below 25,800. Multi-day down, today down 187.",
-   "Call writing leads: 6.1 lakh fresh calls against 2.2 lakh puts. Top adds: 25,500 CE +1.07 lakh, 25,400 CE +0.89 lakh.",
-   "Ceiling: 25,500 CE now holds 3.0 lakh, the biggest wall. Floor: 25,000 PE holds 1.65 lakh, 339 below spot.",
-   "PCR 0.74, near-strike 0.85; max pain 25,450, 111 above spot. 5-Jan PCR 0.83, max pain 25,500, top call 26,000.",
-   "The 25,350 straddle at 248 implies ±210 by 29-Dec. ATM IV: calls 11.3, puts 9.5. VIX 13.2, up 1%. No futures print."
+   "Spot 25,345, 195 above the 25,150 stop and 455 below 25,800. Low 25,285. Multi-day down, today down 181.",
+   "Call writing leads hard: 8.8 lakh fresh calls against 1.7 lakh puts. Top adds: 25,500 CE +1.29 lakh, 25,400 CE +1.26 lakh.",
+   "Ceiling: 25,500 CE holds 3.2 lakh, the biggest wall. Floor: 25,000 PE holds 1.7 lakh, 345 below spot.",
+   "PCR 0.67, near-strike 0.73; max pain 25,400, 55 above spot. 5-Jan PCR 0.82, max pain 25,500, top call 25,500.",
+   "The 25,350 straddle at 250 implies ±213 by 29-Dec. ATM IV: calls 11.3, puts 9.9. VIX 13.2, up 0.6%. No futures print."
   ],
   "plan": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "label": "Sell zone",
-    "text": "None. Call 78 takes no lean; today already fell 187, near a full 211 dayMove."
+    "text": "None. Call 78 takes no lean; today already fell 181, near a full 210 dayMove."
    },
    {
     "label": "Target",
@@ -36,7 +36,7 @@
     "text": "Selling after a 187-point fall. Holding short options over the Christmas long weekend."
    }
   ],
-  "risk": "No position, so ₹0 at risk. Spot is 189 above the stop, under one dayMove. Friday is a holiday; weekend gap risk. Paper."
+  "risk": "No position, so ₹0 at risk. Spot is 195 above the stop, under one dayMove. Friday is a holiday; weekend gap risk. Paper."
  },
  "calls": [
   {
@@ -900,18 +900,18 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "24-Dec-2026 10:16",
+  "written": "24-Dec-2026 11:16",
   "for": "Thursday 24 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty slid to 25,339, down 187, still inside our range. We keep waiting; no trade today.",
+  "headline": "Nifty slid to 25,345, down 181, still inside our range. We keep waiting; no trade today.",
   "do": "Nothing. Watch whether Nifty stays between 25,150 and 25,800. A 15-minute close beyond either ends the plan. Monday's plan comes today after 3:30 pm.",
   "dont": "Don't sell now; it has already fallen almost a normal day's move. Don't buy the dip either; the bigger trend is down.",
   "stop": "If Nifty goes below 25,150 or above 25,800, today's plan is over. Stay out until Monday.",
   "trade": null,
   "why": [
-   "Nifty fell 187 points this morning, close to its normal full-day move of about 211.",
-   "Big traders added about three times more bets that it won't rise (6.1 lakh) than that it won't fall.",
+   "Nifty fell 181 points this morning, close to its normal full-day move of about 210.",
+   "Big traders added about five times more bets that it won't rise (8.8 lakh) than that it won't fall.",
    "The biggest bet now says Nifty stays below 25,500. The biggest floor bet is far away at 25,000.",
    "Friday is a Christmas holiday. Holding a trade over three closed days is extra risk for little reward."
   ],
@@ -919,15 +919,15 @@
  },
  "bank": {
   "current": {
-   "written": "24-Dec-2026 10:16",
+   "written": "24-Dec-2026 11:16",
    "for": "Rest of Thursday 24-Dec-2026 (monthly expiry 29-Dec; Friday is a holiday)",
-   "stance": "Call 56 holds: Bank Nifty stays between 61,850 and 63,900 today, no lean, no trade. Trend down; today down.",
+   "stance": "Call 56 holds: Bank Nifty stays between 61,850 and 63,900 today, no lean, no trade. Trend down; today flat.",
    "lines": [
-    "Spot 62,852, 1,002 above the 61,850 stop and 1,048 below 63,900. Low 62,666. Multi-day down, today down 138.",
-    "Call writing leads: 38,000 fresh calls against 23,200 puts. Top adds: 63,000 CE +7,400, 63,500 CE +6,950.",
-    "Ceiling (29-Dec): 65,000 CE holds 52,600, 64,000 CE 40,400. Floor: 60,000 PE 30,500, 62,000 PE 29,100.",
-    "PCR 0.82, near-strike 0.88; max pain 63,000, 148 above spot. January PCR 0.83, max pain 64,000.",
-    "The 62,800 straddle at 766 implies ±651 by 29-Dec. ATM IV: calls 13.6, puts 12.1. No futures print."
+    "Spot 62,971, 1,121 above the 61,850 stop and 929 below 63,900. Range today 62,666–63,107. Multi-day down, today flat.",
+    "Call writing leads: 39,800 fresh calls against 18,900 puts. Top adds: 63,000 CE +8,800, 63,500 CE +5,500.",
+    "Ceiling (29-Dec): 65,000 CE holds 51,000, 64,000 CE 41,200. Floor: 60,000 PE 29,600, 62,000 PE 27,700.",
+    "PCR 0.81, near-strike 0.85; max pain 63,000, 29 above spot. January PCR 0.82, max pain 64,000.",
+    "The 62,900 straddle at 760 implies ±646 by 29-Dec. ATM IV: calls 13.5, puts 12.4. No futures print."
    ],
    "plan": [
     {
@@ -955,22 +955,22 @@
      "text": "Chasing the slide. Naked strikes before monthly expiry. Holding over the long weekend."
     }
    ],
-   "risk": "No position, so ₹0 at risk. Bank Nifty swings about 523 a day; Friday's holiday adds weekend gap risk. Paper."
+   "risk": "No position, so ₹0 at risk. Bank Nifty swings about 522 a day; Friday's holiday adds weekend gap risk. Paper."
   },
   "simple": {
-   "written": "24-Dec-2026 10:16",
+   "written": "24-Dec-2026 11:16",
    "for": "Thursday 24 Dec",
    "light": "amber",
    "lightLabel": "Wait, no trade today",
-   "headline": "Bank Nifty eased to 62,852, down 138, well inside our range. We keep waiting; no trade today.",
+   "headline": "Bank Nifty is flat at 62,971, well inside our range. We keep waiting; no trade today.",
    "do": "Nothing. Watch whether Bank Nifty stays between 61,850 and 63,900. A 15-minute close beyond either ends the plan. Monday's plan comes today after 3:30 pm.",
-   "dont": "Don't sell the dip; the range is wide and there is no clear side. Don't buy it either; the bigger trend is down.",
+   "dont": "Don't sell or buy here; there is no clear side, and the bigger trend is down.",
    "stop": "If Bank Nifty goes below 61,850 or above 63,900, today's plan is over. Stay out until Monday.",
    "trade": null,
    "why": [
-    "Bank Nifty is down 138 today, a small move next to its normal day of about 523 points.",
-    "Big traders added more bets that it won't rise (38,000) than that it won't fall (23,200).",
-    "Big traders bet it won't fall below 62,000. It sits about 850 points above that.",
+    "Bank Nifty is nearly flat today, swinging only 441 points, less than its normal day of about 522.",
+    "Big traders added about twice as many bets that it won't rise (39,800) as that it won't fall (18,900).",
+    "Big traders bet it won't fall below 62,000. It sits about 970 points above that.",
     "Friday is a Christmas holiday. Holding a trade over three closed days is extra risk for little reward."
    ],
    "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
