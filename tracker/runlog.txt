@@ -219,3 +219,4 @@
 24-Dec 10:12Z | data 24-Dec-2026 15:40 | spot 25280.4 | fetch refreshed | push PUSHED | clone rm blocked, synced existing checkout instead
 25-Dec 03:48Z | data 24-Dec-2026 15:45 | spot 25280.4 | fetch refreshed | push PUSHED | market holiday, same session, numbers only
 25-Dec 04:47Z | data 24-Dec-2026 15:45 (fetched 25-Dec 10:17) | spot 25280.4 | fetch refreshed (holiday, prices unchanged) | push PUSHED | NSE shut for Christmas; calls 79/57 kept
+25-Dec 05:47Z | data 24-Dec-2026 15:45 | spot 25280.4 | fetch refreshed (holiday, same quotes) | push PUSHED | Christmas holiday: calls 79/57 kept, nothing scored, no artifact publish
