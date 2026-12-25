@@ -1,14 +1,14 @@
 {
  "current": {
-  "written": "24-Dec-2026 15:40",
+  "written": "24-Dec-2026 15:45",
   "for": "Monday 28-Dec-2026 (weekly expiry Tuesday 29-Dec)",
   "stance": "Call 79: Nifty stays between 24,900 and 25,550 on Monday, no lean, no trade. Trend down; today down 246.",
   "lines": [
-   "Call 78 ended right: range 25,150–25,800 held (low 25,253). Spot 25,280, 380 above Monday's 24,900 floor, 270 below 25,550. Multi-day down, today down.",
-   "Call writing leads hard: 7.7 lakh fresh calls against 0.6 lakh puts. Top add: 25,400 CE +1.13 lakh; 25,300 CE +0.78 lakh.",
-   "Ceiling: 26,000 CE holds 3.12 lakh, 25,500 CE 2.70 lakh. Floor: 25,000 PE holds 1.65 lakh, 280 below spot.",
-   "PCR 0.65, near-strike 0.77; max pain 25,400, 120 above spot. 5-Jan PCR 0.81, max pain 25,500.",
-   "The 25,300 straddle at 219 implies ±186 by 29-Dec. ATM IV: calls 8.5, puts 10.0. VIX 12.6, down 3.7%. No futures print."
+   "Call 78 ended right: range held (low 25,253). Spot 25,280, 380 above Monday's 24,900 floor, 270 below 25,550. Multi-day down, today down. Friday shut.",
+   "Call writing leads hard: 7.6 lakh fresh calls against 0.2 lakh puts. Top add: 25,400 CE +1.35 lakh; 25,300 CE +0.78 lakh.",
+   "Ceiling: 26,000 CE holds 3.04 lakh, 25,500 CE 2.56 lakh. Floor: 25,000 PE holds 1.66 lakh, 280 below spot.",
+   "PCR 0.64, near-strike 0.75; max pain 25,400, 120 above spot. 5-Jan PCR 0.80, max pain 25,500.",
+   "The 25,300 straddle at 215 implies ±183 by 29-Dec. ATM IV: calls 7.8, puts 10.5. VIX 12.7, down 3.2%. No futures print."
   ],
   "plan": [
    {
@@ -29,7 +29,7 @@
    },
    {
     "label": "Structure",
-    "text": "None. A 25,000/24,900 put spread pays about ₹10, under 15% of the 100 width; too thin."
+    "text": "None. A 25,000/24,900 put spread pays about ₹11, under 15% of the 100 width; too thin."
    },
    {
     "label": "Avoid",
@@ -911,7 +911,7 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "24-Dec-2026 15:40",
+  "written": "24-Dec-2026 15:45",
   "for": "Monday 28 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade Monday",
@@ -922,7 +922,7 @@
   "trade": null,
   "why": [
    "Nifty fell 246 points today, more than a normal day's move of about 200.",
-   "Big traders added about thirteen times more bets that it won't rise (7.7 lakh) than that it won't fall.",
+   "Big traders added far more bets that it won't rise (7.6 lakh) than that it won't fall (0.2 lakh).",
    "The biggest floor bet is at 25,000, only 280 points below today's close.",
    "The market is shut for three days. A Monday opening jump either way is likely, so we let it settle."
   ],
@@ -930,15 +930,15 @@
  },
  "bank": {
   "current": {
-   "written": "24-Dec-2026 15:40",
+   "written": "24-Dec-2026 15:45",
    "for": "Monday 28-Dec-2026 (monthly expiry Tuesday 29-Dec)",
    "stance": "Call 57: Bank Nifty stays between 61,850 and 63,850 on Monday, no lean, no trade. Trend down; today flat.",
    "lines": [
-    "Call 56 ended right: range 61,850–63,900 held (low 62,666). Spot 62,977, 1,127 above Monday's 61,850 floor, 873 below 63,850. Multi-day down, today flat.",
-    "Put writing leads mildly: 29,400 fresh puts against 20,000 calls. Top add: 61,500 PE +8,700; 63,000 PE +7,300.",
-    "Ceiling (29-Dec): 65,000 CE holds 48,000, 64,000 CE 40,000 and adding. Floor: 60,000 PE 30,000, 62,000 PE 28,500.",
-    "PCR 0.85, near-strike 0.93; max pain 63,100, near spot. January PCR 0.88, max pain 64,000.",
-    "The 63,000 straddle at 654 implies ±556 by 29-Dec. ATM IV: calls 9.6, puts 12.5, puts dearer. No futures print."
+    "Call 56 ended right: range held (low 62,666). Spot 62,977, 1,127 above Monday's 61,850 floor, 873 below 63,850. Multi-day down, today flat. Friday shut.",
+    "Put writing leads mildly: 15,900 fresh puts against 6,600 calls. Top add: 63,000 PE +6,700; 61,500 PE +5,700.",
+    "Ceiling (29-Dec): 65,000 CE holds 47,000, 64,000 CE 38,000. Floor: 60,000 PE 29,700, 62,000 PE 28,600.",
+    "PCR 0.84, near-strike 0.92; max pain 63,000, near spot. January PCR 0.87, max pain 64,000.",
+    "The 63,000 straddle at 656 implies ±558 by 29-Dec. ATM IV: calls 8.9, puts 13.4, puts dearer. No futures print."
    ],
    "plan": [
     {
@@ -969,7 +969,7 @@
    "risk": "No position, so ₹0 at risk. Bank Nifty swings about 499 a day; three closed days add gap risk before expiry. Paper."
   },
   "simple": {
-   "written": "24-Dec-2026 15:40",
+   "written": "24-Dec-2026 15:45",
    "for": "Monday 28 Dec",
    "light": "amber",
    "lightLabel": "Wait, no trade Monday",
@@ -980,7 +980,7 @@
    "trade": null,
    "why": [
     "Bank Nifty swung 569 points today, more than its normal day of about 499, and ended flat.",
-    "Big traders added slightly more bets that it won't fall (29,400) than that it won't rise (20,000).",
+    "Big traders added more bets that it won't fall (15,900) than that it won't rise (6,600).",
     "The most popular strike on both sides is 63,000, right where it trades now.",
     "The market is shut for three days, and contracts expire Tuesday. That is extra risk for little reward."
    ],
