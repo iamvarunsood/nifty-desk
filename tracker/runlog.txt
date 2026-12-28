@@ -228,3 +228,4 @@
 28-Dec 03:48Z | data 28-Dec-2026 09:16 | spot 25226 | fetch refreshed | push PUSHED | intraday, calls 79/57 kept
 28-Dec 04:47Z | data 28-Dec-2026 10:16 | spot 25,226 | fetch refreshed | push PUSHED | old clone not removed (rm blocked); reused via fetch+reset
 28-Dec 05:47Z | data 28-Dec-2026 11:15 | spot 25353 | fetch refreshed | push PUSHED | clone step skipped (workspace dir), used fetch+reset
+28-Dec 06:48Z | data 28-Dec-2026 12:15 | spot 25268 | fetch refreshed | push PUSHED | clone dir reused (rm blocked); add_repo tool unavailable
