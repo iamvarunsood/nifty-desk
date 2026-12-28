@@ -227,3 +227,4 @@
 25-Dec 10:11Z | data 24-Dec-2026 15:45 | spot 25280.4 | fetch refreshed (holiday, same close) | push PUSHED | Christmas holiday: no new session, calls 79/57 kept, no scoring or review
 28-Dec 03:48Z | data 28-Dec-2026 09:16 | spot 25226 | fetch refreshed | push PUSHED | intraday, calls 79/57 kept
 28-Dec 04:47Z | data 28-Dec-2026 10:16 | spot 25,226 | fetch refreshed | push PUSHED | old clone not removed (rm blocked); reused via fetch+reset
+28-Dec 05:47Z | data 28-Dec-2026 11:15 | spot 25353 | fetch refreshed | push PUSHED | clone step skipped (workspace dir), used fetch+reset
