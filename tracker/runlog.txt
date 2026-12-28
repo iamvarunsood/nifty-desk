@@ -231,3 +231,4 @@
 28-Dec 06:48Z | data 28-Dec-2026 12:15 | spot 25268 | fetch refreshed | push PUSHED | clone dir reused (rm blocked); add_repo tool unavailable
 28-Dec 07:48Z | data 28-Dec-2026 13:15 | spot 25306 | fetch refreshed | push PUSHED | intraday, calls 79/57 kept
 28-Dec 08:48Z | data 28-Dec-2026 14:16 | spot 25,300 | fetch refreshed | push PUSHED | existing clone reused (rm -rf blocked)
+28-Dec 09:48Z | data 28-Dec-2026 15:15 | spot 25353 | fetch refreshed | push PUSHED | clone rm blocked, reset existing checkout instead
