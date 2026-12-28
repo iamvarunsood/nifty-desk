@@ -225,3 +225,4 @@
 25-Dec 08:47Z | data 24-Dec-2026 15:45 (fetched 25-Dec 14:17) | spot 25280.4 | fetch refreshed (holiday, same quotes) | push PUSHED | NSE closed for Christmas; calls 79/57 kept, nothing scored, no artifact publish; repo reused (rm -rf blocked)
 25-Dec 09:47Z | data 24-Dec-2026 15:45 (fetched 25-Dec 15:17) | spot 25280.4 | fetch refreshed (holiday, same quotes) | push PUSHED | NSE closed for Christmas; calls 79/57 kept, nothing scored, no artifact publish; repo reused (rm -rf blocked)
 25-Dec 10:11Z | data 24-Dec-2026 15:45 | spot 25280.4 | fetch refreshed (holiday, same close) | push PUSHED | Christmas holiday: no new session, calls 79/57 kept, no scoring or review
+28-Dec 03:48Z | data 28-Dec-2026 09:16 | spot 25226 | fetch refreshed | push PUSHED | intraday, calls 79/57 kept
