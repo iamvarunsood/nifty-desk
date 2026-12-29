@@ -1,14 +1,14 @@
 {
  "current": {
-  "written": "29-Dec-2026 11:15",
+  "written": "29-Dec-2026 12:15",
   "for": "Tuesday 29-Dec-2026 (rest of today; Nifty weekly and Bank Nifty monthly expiry)",
-  "stance": "Call 80 stands: Nifty stays between 25,000 and 25,700 on today's expiry, no lean, no trade. Trend down; today down 80.",
+  "stance": "Call 80 stands: Nifty stays between 25,000 and 25,700 on today's expiry, no lean, no trade. Trend down; today down 162.",
   "lines": [
-   "Call 80 holds: spot 25,311, 311 above the 25,000 floor and 389 below 25,700. Low so far 25,293. Multi-day down, today down.",
-   "Call writing now leads: 21.6 lakh fresh calls against 14.8 lakh puts. Top add: 25,400 CE +4.98 lakh.",
-   "Ceiling: 25,400 CE holds 6.89 lakh, 25,500 CE 5.14 lakh. Floor: 25,300 PE 5.15 lakh, 25,200 PE 4.20 lakh.",
-   "PCR 0.83, near-strike 0.84; max pain 25,350, 39 above spot. 5-Jan PCR 0.74, max pain 25,400.",
-   "The 25,300 straddle at 82 implies ±70 by today's close. ATM IV: calls 7.5, puts 7.8. VIX 12.9, down 0.4%. No futures print."
+   "Call 80 holds: spot 25,228, 228 above the 25,000 floor and 472 below 25,700. At the day's low 25,227. Multi-day down, today down.",
+   "Call writing dominates: 27.4 lakh fresh calls against 10.3 lakh puts. Top add: 25,300 CE +5.31 lakh.",
+   "Ceiling: 25,400 CE holds 6.59 lakh, 25,300 CE 6.49 lakh. Floor: 25,200 PE 4.69 lakh, 25,150 PE 3.15 lakh.",
+   "PCR 0.67, down from 0.83; max pain 25,300, 72 above spot. 5-Jan PCR 0.66, max pain 25,400.",
+   "The 25,250 straddle at 71 implies ±61 by today's close. ATM IV: calls 6.5, puts 5.5. VIX 13.1, up 0.9%. No futures print."
   ],
   "plan": [
    {
@@ -21,7 +21,7 @@
    },
    {
     "label": "Target",
-    "text": "None, as there is no trade. Watch 25,300, the put wall, and 25,400, the call wall."
+    "text": "None, as there is no trade. Watch 25,200, the put wall, and 25,300, the new call wall."
    },
    {
     "label": "Invalidation",
@@ -29,14 +29,14 @@
    },
    {
     "label": "Structure",
-    "text": "None. 25,050 PE pays ₹1.1 and 25,550 CE ₹1.7, far under 15% of a 100 width; too thin."
+    "text": "None. 25,050 PE pays ₹1.9 and 25,500 CE ₹2.2, far under 15% of a 100 width; too thin."
    },
    {
     "label": "Avoid",
     "text": "Selling naked options on expiry day. Buying cheap expiring options as lottery tickets."
    }
   ],
-  "risk": "No position, so ₹0 at risk. Expiry day; options decay to zero by 15:30 and moves can run fast. Paper."
+  "risk": "No position, so ₹0 at risk. Expiry day; Nifty sits at the day's low and moves can run fast into 15:30. Paper."
  },
  "calls": [
   {
@@ -922,34 +922,34 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "29-Dec-2026 11:15",
+  "written": "29-Dec-2026 12:15",
   "for": "Tuesday 29 Dec (rest of today)",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty slipped to 25,293 and is about 25,311, still inside our range. Weekly contracts expire today; we wait.",
+  "headline": "Nifty fell 162 to about 25,228, its low for the day, but is still inside our range. Weekly contracts expire today; we wait.",
   "do": "Nothing. Watch whether Nifty stays between 25,000 and 25,700 today. A 15-minute close beyond either ends the plan.",
   "dont": "Don't buy or sell options today; they expire at 3:30 pm and can swing to zero fast.",
   "stop": "If Nifty goes below 25,000 or above 25,700, today's plan is over. Stay out until Wednesday.",
   "trade": null,
   "why": [
-   "Nifty opened at 25,401, dipped to 25,293, and is about 25,311 now, down 80.",
-   "Big traders placed more new bets that it won't rise (22 lakh) than that it won't fall (15 lakh).",
-   "The biggest bet it won't rise sits at 25,400; the biggest it won't fall sits at 25,300.",
+   "Nifty opened at 25,401, slid to 25,227, and is about 25,228 now, down 162.",
+   "Big traders placed far more new bets that it won't rise (27 lakh) than that it won't fall (10 lakh).",
+   "The biggest bet it won't rise sits at 25,300–25,400; the biggest it won't fall sits at 25,200.",
    "Weekly contracts expire today, so prices can jump fast near the end."
   ],
   "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
  },
  "bank": {
   "current": {
-   "written": "29-Dec-2026 11:15",
+   "written": "29-Dec-2026 12:15",
    "for": "Tuesday 29-Dec-2026 (rest of today; Nifty weekly and Bank Nifty monthly expiry)",
-   "stance": "Call 58 stands: Bank Nifty stays between 62,500 and 64,600 on today's monthly expiry, no lean, no trade. Trend flat; today down 278.",
+   "stance": "Call 58 stands: Bank Nifty stays between 62,500 and 64,600 on today's monthly expiry, no lean, no trade. Trend flat; today down 506.",
    "lines": [
-    "Call 58 holds: spot 63,113, 613 above the 62,500 floor and 1,487 below 64,600. Low so far 63,110. Multi-day flat, today down.",
-    "Call writing leads: 4.33 lakh fresh calls against 2.52 lakh puts. Top adds: 63,500 CE +84,600; 63,000 PE +49,100.",
-    "Ceiling: 63,500 CE holds 1.12 lakh, 64,000 CE 70,000. Floor: 63,000 PE 92,300, 62,500 PE 54,000.",
-    "PCR 0.86, near-strike 0.90; max pain 63,200, 87 above spot. January PCR 0.96, max pain 64,000.",
-    "The 63,100 straddle at 236 implies ±201 by today's close. ATM IV: calls 8.4, puts 9.4. VIX 12.9, down 0.4%. No futures print."
+    "Call 58 holds: spot 62,885, 385 above the 62,500 floor and 1,715 below 64,600. At the day's low 62,879. Multi-day flat, today down.",
+    "Call writing dominates: 5.58 lakh fresh calls against 2.27 lakh puts. Top adds: 63,500 CE +90,500; 63,000 CE +61,200.",
+    "Ceiling: 63,500 CE holds 1.17 lakh, 63,000 CE 87,100. Floor: 62,500 PE 59,500, 62,800 PE 56,200.",
+    "PCR 0.73, down from 0.86; max pain 63,000, 115 above spot. January PCR 0.95, max pain 64,000.",
+    "The 62,900 straddle at 208 implies ±177 by today's close. ATM IV: calls 7.6, puts 7.3. Today's 506 fall is a full normal day."
    ],
    "plan": [
     {
@@ -958,11 +958,11 @@
     },
     {
      "label": "Sell zone",
-     "text": "None. Call 58 takes no lean; no selling into the 63,000 put wall."
+     "text": "None. Call 58 takes no lean; today already fell a full day's move, so no chasing."
     },
     {
      "label": "Target",
-     "text": "None, as there is no trade. Watch 63,000, the put wall, and 63,500, the call wall."
+     "text": "None, as there is no trade. Watch 62,500, the put wall, and 63,000, the call wall."
     },
     {
      "label": "Invalidation",
@@ -970,29 +970,29 @@
     },
     {
      "label": "Structure",
-     "text": "None. The 62,500 PE pays about ₹6, near 1% of a 500 width; too thin."
+     "text": "None. The 62,400 PE pays about ₹6, near 1% of a 500 width; too thin."
     },
     {
      "label": "Avoid",
-     "text": "Holding short options into the monthly expiry. Chasing a break of 63,000 or 63,500."
+     "text": "Holding short options into the monthly expiry. Chasing a break of 62,500."
     }
    ],
-   "risk": "No position, so ₹0 at risk. Bank Nifty swings about 510 a day; monthly expiry means fast moves. Paper."
+   "risk": "No position, so ₹0 at risk. Bank Nifty sits 385 above our floor after a 506 fall; monthly expiry means fast moves. Paper."
   },
   "simple": {
-   "written": "29-Dec-2026 11:15",
+   "written": "29-Dec-2026 12:15",
    "for": "Tuesday 29 Dec (rest of today)",
    "light": "amber",
    "lightLabel": "Wait, no trade today",
-   "headline": "Bank Nifty slipped to 63,110 and is near 63,113, still inside our range. Monthly contracts expire today; we wait.",
+   "headline": "Bank Nifty fell 506 to about 62,885, its low for the day, but is still inside our range. Monthly contracts expire today; we wait.",
    "do": "Nothing. Watch whether Bank Nifty stays between 62,500 and 64,600 today. A 15-minute close beyond either ends the plan.",
    "dont": "Don't trade the monthly expiry; options expire at 3:30 pm and swings can be big.",
    "stop": "If Bank Nifty goes below 62,500 or above 64,600, today's plan is over. Stay out until Wednesday.",
    "trade": null,
    "why": [
-    "Bank Nifty opened at 63,490, slid to 63,110, and is about 63,113 now, down 278.",
-    "Big traders placed more new bets that it won't rise (4.3 lakh) than that it won't fall (2.5 lakh).",
-    "The biggest bet it won't fall is at 63,000; the biggest it won't rise is 63,500.",
+    "Bank Nifty opened at 63,490, slid to 62,879, and is about 62,885 now, down 506.",
+    "Big traders placed more than twice as many new bets that it won't rise (5.6 lakh) as that it won't fall (2.3 lakh).",
+    "The biggest bet it won't fall is at 62,500; the biggest it won't rise is 63,500.",
     "Monthly contracts expire today; prices can swing hard, so no new trade."
    ],
    "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
