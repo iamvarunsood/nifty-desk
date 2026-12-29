@@ -233,3 +233,4 @@
 28-Dec 08:48Z | data 28-Dec-2026 14:16 | spot 25,300 | fetch refreshed | push PUSHED | existing clone reused (rm -rf blocked)
 28-Dec 09:48Z | data 28-Dec-2026 15:15 | spot 25353 | fetch refreshed | push PUSHED | clone rm blocked, reset existing checkout instead
 28-Dec 10:12Z | data 28-Dec-2026 15:39 | spot 25390.65 | fetch refreshed | push PUSHED | close run; artifact updated; repo dir not re-cloned (fetch+reset)
+29-Dec 03:48Z | data 29-Dec-2026 09:16 | spot 25350 | fetch refreshed | push PUSHED | intraday, calls 80/58 kept
