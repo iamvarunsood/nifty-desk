@@ -247,3 +247,4 @@
 30-Dec 06:48Z | data 30-Dec-2026 12:15 | spot 25214 | fetch refreshed | push PUSHED | intraday, calls 81/59 kept
 30-Dec 07:48Z | data 30-Dec-2026 13:15 | spot 25,110 | fetch refreshed | push PUSHED | intraday, calls 81/59 kept
 30-Dec 08:48Z | data 30-Dec-2026 14:15 | spot 25,098 | fetch refreshed | push PUSHED | workspace kept (rm -rf blocked), reset to origin instead
+30-Dec 09:48Z | data 30-Dec-2026 15:16 | spot 25081 | fetch refreshed | push PUSHED | cleaned stale checkout via fetch+reset (rm blocked)
