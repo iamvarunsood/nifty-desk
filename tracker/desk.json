@@ -1,27 +1,27 @@
 {
  "current": {
-  "written": "30-Dec-2026 09:17",
+  "written": "30-Dec-2026 10:15",
   "for": "Wednesday 30-Dec-2026 (rest of day)",
-  "stance": "Call 81 holds: Nifty stays between 24,900 and 25,550 today, no lean, no trade. Trend flat; today up 81.",
+  "stance": "Call 81 holds: Nifty stays between 24,900 and 25,550 today, no lean, no trade. Trend flat; today up 152.",
   "lines": [
-   "Nifty 25,356 sits mid-box: 456 above the 24,900 floor, 194 below the 25,550 ceiling. Day range 25,285–25,365. Multi-day flat, today up.",
-   "First minutes: put writing 0.42 lakh outpaces call writing 0.18 lakh. Top add was 25,300 PE, +9,926.",
-   "5-Jan PCR 0.73; max pain 25,350, right at spot. Ceiling 25,500 CE 0.97 lakh; floor 25,200 PE 0.78 lakh, freshest at +4,374.",
-   "5-Jan straddle 299 implies ±254 by expiry. IV puts 14.4 over calls 10.4. VIX 13.0, down 0.8%.",
-   "No futures print. 12-Jan straddle 448 implies ±381; max pain 25,400."
+   "Nifty 25,427 sits 527 above the 24,900 floor and 123 below the 25,550 ceiling. Day high 25,496 touched the 25,500 wall. Multi-day flat, today up.",
+   "Put writing 7.4 lakh doubles call writing 3.5 lakh this morning. Top add was 25,400 PE, +1.34 lakh.",
+   "5-Jan PCR 1.01; max pain 25,450, just above spot. Ceiling 25,500 CE 1.52 lakh; floor 25,400 PE 1.70 lakh.",
+   "5-Jan straddle 309 implies ±263 by expiry. ATM call IV 13.0 over put IV 10.5. VIX 12.7, down 3.5%.",
+   "No futures print. 12-Jan straddle 450 implies ±383; max pain 25,450; PCR 0.89."
   ],
   "plan": [
    {
     "label": "Buy zone",
-    "text": "None. lean_allowed is none, and a 15-minute reclaim before 09:30 doesn't count."
+    "text": "None. lean_allowed is none; today's 152-point rise is most of a 203-point normal day, so no chasing."
    },
    {
     "label": "Sell zone",
-    "text": "None. No lean on a flat trend; no shorting the opening minutes."
+    "text": "None. No lean on a flat trend; no shorting a rising morning."
    },
    {
     "label": "Target",
-    "text": "None, as there is no trade. Watch 25,200, the put floor, and 25,500, the call ceiling."
+    "text": "None, as there is no trade. Watch 25,400, the put floor, and 25,500, the call ceiling."
    },
    {
     "label": "Invalidation",
@@ -33,10 +33,10 @@
    },
    {
     "label": "Avoid",
-    "text": "Selling naked options. Chasing a move toward 25,500 in the first hour."
+    "text": "Selling naked options. Buying calls above 25,500 after a 152-point rise."
    }
   ],
-  "risk": "No position, so ₹0 at risk. The 25,550 ceiling is only 194 away, under one normal day of 208. Paper."
+  "risk": "No position, so ₹0 at risk. The 25,550 ceiling is only 123 away; a break there ends call 81 wrong. Paper."
  },
  "calls": [
   {
@@ -933,43 +933,43 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "30-Dec-2026 09:17",
+  "written": "30-Dec-2026 10:15",
   "for": "Wednesday 30 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty opened firm, up about 81 to 25,356. No clear trend, so we still pick no side and wait.",
-  "do": "Nothing. Watch whether Nifty stays between 24,900 and 25,550. Only a 15-minute close beyond either, after 9:30 am, counts.",
-  "dont": "Don't chase the early rise. Don't buy cheap calls hoping for a jump above 25,500.",
+  "headline": "Nifty is up about 152 to 25,427, near the top of today's box. No clear trend, so we still pick no side and wait.",
+  "do": "Nothing. Watch whether Nifty stays between 24,900 and 25,550. Only a 15-minute close beyond either counts.",
+  "dont": "Don't chase the rise. Don't buy cheap calls hoping for a jump above 25,500.",
   "stop": "If Nifty goes below 24,900 or above 25,550, today's plan is over. Stay out until Thursday.",
   "trade": null,
   "why": [
-   "Nifty opened at 25,322 and has traded between 25,285 and 25,365 so far.",
-   "In the first minutes, big traders placed more new bets that it won't fall (42,000) than that it won't rise (18,000).",
-   "A big bet it won't rise sits at 25,500; the newest bet it won't fall sits at 25,300.",
-   "Option prices say Nifty could move about 254 points either way by 5 January."
+   "Nifty opened at 25,322 and has traded between 25,285 and 25,496 so far.",
+   "Big traders placed about twice as many new bets that it won't fall (7.4 lakh) as that it won't rise (3.5 lakh).",
+   "A big bet it won't rise sits at 25,500; a big bet it won't fall sits at 25,400.",
+   "Option prices say Nifty could move about 263 points either way by 5 January."
   ],
   "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
  },
  "bank": {
   "current": {
-   "written": "30-Dec-2026 09:17",
+   "written": "30-Dec-2026 10:15",
    "for": "Wednesday 30-Dec-2026 (rest of day)",
-   "stance": "Call 59 holds: Bank Nifty stays between 61,950 and 63,750 today, no lean, no trade. Trend flat; today up 251.",
+   "stance": "Call 59 holds: Bank Nifty stays between 61,950 and 63,750 today, no lean, no trade. Trend now up; today up 399.",
    "lines": [
-    "Bank Nifty 63,101 sits mid-box: 1,151 above the 61,950 floor, 649 below the 63,750 ceiling. Day range 62,869–63,119. Multi-day flat, today up.",
-    "First minutes: put writing 1,785 edges call writing 1,396. Top add was 63,000 PE, +405.",
-    "January PCR 0.93; max pain 63,500, 400 above spot. Ceiling 65,000 CE 33,900; floor 63,000 PE 22,700.",
-    "January straddle 2,069 implies ±1,759 by 25-Jan. IV puts 17.3 over calls 13.8. VIX 13.0.",
-    "No futures print. Today's 250-point move so far is half a normal 517-point day."
+    "Bank Nifty 63,249 sits 1,299 above the 61,950 floor and 501 below the 63,750 ceiling. Day high 63,366. Multi-day trend turned up; today up.",
+    "Rule b: the up lean is new intraday, so call 59 stays no-lean. Any lean waits for the close-run call.",
+    "Call writing 25,300 edges put writing 22,600. Top adds: 65,000 CE +7,006; 63,500 PE +3,569.",
+    "January PCR 0.95; max pain 63,500, 251 above spot. Ceiling 65,000 CE 40,800; floor 63,000 PE 25,700.",
+    "January straddle 2,024 implies ±1,720 by 25-Jan. ATM call IV 15.3 over put IV 14.6. No futures print."
    ],
    "plan": [
     {
      "label": "Buy zone",
-     "text": "None. The trend is flat, so lean_allowed is none: no side."
+     "text": "None today. Call 59 is no-lean; the new up trend is for tomorrow's call to weigh."
     },
     {
      "label": "Sell zone",
-     "text": "None. No lean on a flat trend; no shorting the opening minutes."
+     "text": "None. Never sell into an up trend."
     },
     {
      "label": "Target",
@@ -985,26 +985,26 @@
     },
     {
      "label": "Avoid",
-     "text": "Selling naked January options. Chasing a push toward 63,500 in the first hour."
+     "text": "Selling naked January options. Chasing a push toward 63,750 after a 399-point rise."
     }
    ],
-   "risk": "No position, so ₹0 at risk. The 63,750 ceiling is 649 away, about one normal day of 517. Paper."
+   "risk": "No position, so ₹0 at risk. The 63,750 ceiling is 501 away, about one normal day of 504. Paper."
   },
   "simple": {
-   "written": "30-Dec-2026 09:17",
+   "written": "30-Dec-2026 10:15",
    "for": "Wednesday 30 Dec",
    "light": "amber",
    "lightLabel": "Wait, no trade today",
-   "headline": "Bank Nifty opened up about 251 to 63,101. No clear trend, so we still pick no side and wait.",
-   "do": "Nothing. Watch whether Bank Nifty stays between 61,950 and 63,750. Only a 15-minute close beyond either, after 9:30 am, counts.",
+   "headline": "Bank Nifty is up about 399 to 63,249. The trend is turning up, but today's plan stays: pick no side and wait.",
+   "do": "Nothing. Watch whether Bank Nifty stays between 61,950 and 63,750. Only a 15-minute close beyond either counts.",
    "dont": "Don't buy January options to guess the direction; they cost over ₹1,000 per point and lose value daily.",
    "stop": "If Bank Nifty goes below 61,950 or above 63,750, today's plan is over. Stay out until Thursday.",
    "trade": null,
    "why": [
-    "Bank Nifty opened at 63,038 and has traded between 62,869 and 63,119 so far.",
-    "Big traders added slightly more bets that it won't fall (1,785) than that it won't rise (1,396).",
-    "A big bet it won't fall sits at 63,000; big bets it won't rise sit at 65,000.",
-    "Option prices say Bank Nifty could move about 1,760 points either way by 25 January."
+    "Bank Nifty opened at 63,038 and has traded between 62,869 and 63,366 so far.",
+    "Big traders added slightly more bets that it won't rise (25,300) than that it won't fall (22,600).",
+    "A big bet it won't fall sits at 63,000; the biggest bet it won't rise sits at 65,000.",
+    "Option prices say Bank Nifty could move about 1,720 points either way by 25 January."
    ],
    "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
   },
