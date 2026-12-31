@@ -256,3 +256,4 @@
 31-Dec 07:48Z | data 31-Dec-2026 13:16 | spot 25216.85 | fetch refreshed | push PUSHED | clone skipped (rm blocked), synced existing checkout
 31-Dec 08:48Z | data 31-Dec-2026 14:16 | spot 25181 | fetch refreshed | push PUSHED | intraday, calls 82/60 held
 31-Dec 09:48Z | data 31-Dec-2026 15:16 | spot 25255 | fetch refreshed | push PUSHED | intraday, calls 82/60 kept
+31-Dec 10:15Z | data 31-Dec-2026 15:16 | spot 25255 | fetch stale | push nothing-to-commit | fetch-nse workflow failed (3 attempts); calls 82/60 kept open
