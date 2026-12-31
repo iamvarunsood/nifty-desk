@@ -1,15 +1,15 @@
 {
  "current": {
-  "written": "31-Dec-2026 14:15",
+  "written": "31-Dec-2026 15:16",
   "for": "Thursday 31-Dec-2026 (rest of today)",
-  "stance": "Call 82 holds: Nifty stays between 24,750 and 25,450 today, no lean, no trade. Trend down; today up.",
+  "stance": "Call 82 holds: Nifty stays between 24,750 and 25,450 today, no lean, no trade. Trend flat; today up.",
   "lines": [
-   "Nifty 25,183 at 14:15, 433 above the 24,750 floor and 267 below 25,450. Call 82 stands. Multi-day down, today up 104; range 25,045–25,246.",
-   "Put writing dominates 5-Jan: 4.11 lakh fresh puts while calls are flat (−2,533). PCR 0.76, down from 0.81 at 13:16.",
-   "Floors stacked below spot: 25,100 PE added 62,080, 25,000 PE added 59,933 and 25,150 PE added 58,841.",
-   "Call writers keep covering above: 25,300 CE shed 26,566 and 25,350 CE shed 19,212. The 25,500 CE top wall holds 1.86 lakh.",
-   "Max pain 25,200, at spot. Straddle 266 implies ±226 by 5-Jan; 12-Jan straddle 432, PCR 0.93.",
-   "ATM call IV 11.9 vs put IV 10.8, calls slightly richer. VIX 13.5, up 0.5%. No futures print."
+   "Nifty 25,255 at 15:16, 505 above the 24,750 floor and 195 below 25,450. Call 82 stands. Multi-day flat, today up 177; range 25,045–25,257.",
+   "Put writing dominates 5-Jan: 4.07 lakh fresh puts while calls shed 40,610. PCR 0.76, unchanged from 14:15.",
+   "Floors stacked below spot: 25,100 PE added 60,709, 25,000 PE added 58,052 and 25,150 PE added 53,926.",
+   "Call writers covering near spot: 25,300 CE shed 39,986 and 25,350 CE shed 24,276. The 25,500 CE wall holds 1.95 lakh.",
+   "Max pain 25,250, at spot. Straddle 267 implies ±227 by 5-Jan; 12-Jan straddle 432, PCR 0.93.",
+   "ATM call IV 11.2 vs put IV 11.2, no skew. VIX 13.4, down 0.3%. No futures print."
   ],
   "plan": [
    {
@@ -22,7 +22,7 @@
    },
    {
     "label": "Target",
-    "text": "None, as there is no trade. Watch 25,045, today's low, and 25,450 above."
+    "text": "None, as there is no trade. Watch 25,257, today's high, and 25,450 above."
    },
    {
     "label": "Invalidation",
@@ -34,7 +34,7 @@
    },
    {
     "label": "Avoid",
-    "text": "Selling naked options. Buying cheap calls on a 200-point day."
+    "text": "Selling naked options. Buying cheap calls into the close at the day's high."
    }
   ],
   "risk": "No position, so ₹0 at risk. Call covering at 25,300–25,350 could stretch price toward 25,450; trading above it ends call 82. Paper."
@@ -945,35 +945,35 @@
  ],
  "lot": 65,
  "simple": {
-  "written": "31-Dec-2026 14:15",
+  "written": "31-Dec-2026 15:16",
   "for": "Thursday 31 Dec",
   "light": "amber",
   "lightLabel": "Wait, no trade today",
-  "headline": "Nifty is up 104 at 25,183, holding gains in the afternoon. We still pick no side and wait.",
+  "headline": "Nifty is up 177 at 25,255, at the day's high near the close. We still pick no side and wait.",
   "do": "Nothing. Watch whether Nifty stays between 24,750 and 25,450. Only a 15-minute close beyond either counts.",
-  "dont": "Don't chase the rise by buying cheap calls; today's whole swing is only about 200 points.",
+  "dont": "Don't chase the rise by buying cheap calls at the day's high; today's whole swing is only about 210 points.",
   "stop": "If Nifty goes below 24,750 or above 25,450, today's plan is over. Stay out until Friday.",
   "trade": null,
   "why": [
-   "Nifty sits 433 points above the 24,750 line and 267 below 25,450.",
-   "Today big traders added 4.11 lakh bets that it won't fall, while bets that it won't rise barely changed.",
-   "Bets that it won't fall now cluster at 25,000–25,150; the biggest bet it won't rise sits at 25,500.",
-   "Option prices say Nifty could move about 226 points either way by 5 January."
+   "Nifty sits 505 points above the 24,750 line and 195 below 25,450.",
+   "Today big traders added 4.07 lakh bets that it won't fall, while bets that it won't rise shrank.",
+   "Bets that it won't fall now cluster at 25,000–25,150; the biggest nearby bet it won't rise sits at 25,500.",
+   "Option prices say Nifty could move about 227 points either way by 5 January."
   ],
   "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
  },
  "bank": {
   "current": {
-   "written": "31-Dec-2026 14:15",
+   "written": "31-Dec-2026 15:16",
    "for": "Thursday 31-Dec-2026 (rest of today)",
-   "stance": "Call 60 holds: Bank Nifty stays between 61,750 and 63,450 today, no lean, no trade. Trend down; today flat.",
+   "stance": "Call 60 holds: Bank Nifty stays between 61,750 and 63,450 today, no lean, no trade. Trend flat; today up.",
    "lines": [
-    "Bank Nifty 62,641 at 14:15, 891 above the 61,750 floor and 809 below 63,450. Call 60 stands. Multi-day down, today down 13; range 62,260–62,833.",
-    "January put writing 9,909 contracts vs call writing 7,002 today. PCR 0.90, unchanged from 13:16.",
-    "62,500 CE added most, +2,747; 63,000 CE holds 30,206, the nearest ceiling. Biggest call wall 65,000, 52,964.",
-    "Put wall far off at 60,000, 17,291 contracts. Fresh puts at 61,000 (+1,570) and 62,400 (+1,496).",
-    "Max pain 63,300, about 660 above spot. Straddle 2,031 implies ±1,727 by 25-Jan.",
-    "ATM call IV 15.8 vs put IV 14.9. February PCR 1.29 on thin volume. VIX 13.5. No futures print."
+    "Bank Nifty 62,863 at 15:16, 1,113 above the 61,750 floor and 587 below 63,450. Call 60 stands. Multi-day flat, today up 210; range 62,260–62,863.",
+    "January put writing 7,147 contracts vs call writing 5,880 today. PCR 0.90, unchanged from 14:15.",
+    "62,500 CE added most, +2,419; 63,000 CE holds 29,282, the nearest ceiling. Biggest call wall 65,000, 52,965.",
+    "Put wall far off at 60,000, 17,914 contracts. Fresh puts at 62,000 (+1,637) and 61,000 (+1,499).",
+    "Max pain 63,400, about 545 above spot. Straddle 1,981 implies ±1,684 by 25-Jan.",
+    "ATM call IV 14.7 vs put IV 15.3, puts slightly richer. February PCR 1.29 on thin volume. VIX 13.4. No futures print."
    ],
    "plan": [
     {
@@ -1001,23 +1001,23 @@
      "text": "Selling naked January options. Buying calls on the bounce off today's low."
     }
    ],
-   "risk": "No position, so ₹0 at risk. The 63,450 top is 809 away, about 1.5 normal days; trading above it ends call 60. Paper."
+   "risk": "No position, so ₹0 at risk. The 63,450 top is 587 away, about one normal day; trading above it ends call 60. Paper."
   },
   "simple": {
-   "written": "31-Dec-2026 14:15",
+   "written": "31-Dec-2026 15:16",
    "for": "Thursday 31 Dec",
    "light": "amber",
    "lightLabel": "Wait, no trade today",
-   "headline": "Bank Nifty is flat at 62,641 after bouncing off 62,260. We still pick no side and wait.",
+   "headline": "Bank Nifty is up 210 at 62,863, at the day's high after bouncing off 62,260. We still pick no side and wait.",
    "do": "Nothing. Watch whether Bank Nifty stays between 61,750 and 63,450. Only a 15-minute close beyond either counts.",
-   "dont": "Don't buy January options to guess the direction; they cost over ₹700 per point and lose value daily.",
+   "dont": "Don't buy January options to guess the direction; they cost over ₹1,000 per point and lose value daily.",
    "stop": "If Bank Nifty goes below 61,750 or above 63,450, today's plan is over. Stay out until Friday.",
    "trade": null,
    "why": [
-    "Bank Nifty sits 891 points above the 61,750 line and 809 below 63,450.",
-    "Today big traders added slightly more bets that it won't fall (9,909) than bets that it won't rise (7,002).",
+    "Bank Nifty sits 1,113 points above the 61,750 line and 587 below 63,450.",
+    "Today big traders added slightly more bets that it won't fall (7,147) than bets that it won't rise (5,880).",
     "The biggest bet it won't rise sits at 65,000; the biggest bet it won't fall is far below, at 60,000.",
-    "Option prices say Bank Nifty could move about 1,730 points either way by 25 January."
+    "Option prices say Bank Nifty could move about 1,680 points either way by 25 January."
    ],
    "risk": "No trade, so the most you can lose is ₹0. This plan can be wrong too. Keep paper-trading for two weeks before using real money."
   },
