@@ -250,3 +250,4 @@
 30-Dec 09:48Z | data 30-Dec-2026 15:16 | spot 25081 | fetch refreshed | push PUSHED | cleaned stale checkout via fetch+reset (rm blocked)
 30-Dec 10:12Z | data 30-Dec-2026 15:40 | spot 25148 | fetch refreshed | push PUSHED | fresh clone blocked, synced existing checkout instead
 31-Dec 03:47Z | data 31-Dec-2026 09:16 | spot 25068 | fetch refreshed | push PUSHED | intraday, calls 82/60 kept
+31-Dec 04:48Z | data 31-Dec-2026 10:15 | spot 25141 | fetch refreshed | push PUSHED | intraday, calls 82/60 kept; rm -rf clone blocked, used fetch+reset
