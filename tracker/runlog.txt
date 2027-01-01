@@ -258,3 +258,4 @@
 31-Dec 09:48Z | data 31-Dec-2026 15:16 | spot 25255 | fetch refreshed | push PUSHED | intraday, calls 82/60 kept
 31-Dec 10:15Z | data 31-Dec-2026 15:16 | spot 25255 | fetch stale | push nothing-to-commit | fetch-nse workflow failed (3 attempts); calls 82/60 kept open
 01-Jan 03:48Z | data 01-Jan-2027 09:15 | spot 25187.35 | fetch refreshed | push PUSHED | first run of day: scored 82/60 right, opened 83/61 (no-lean range)
+01-Jan 04:47Z | data 01-Jan-2027 10:15 | spot 25254 | fetch refreshed | push PUSHED | reused existing clone (rm blocked), reset to origin
