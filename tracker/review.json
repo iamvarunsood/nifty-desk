@@ -10,12 +10,6 @@
  ],
  "days": [
   {
-   "date": "16-Dec-2026",
-   "nifty": "One scored: 72 right by the box only. The no-lean range 25,600–26,150 held (low 25,637, high 25,880), but Nifty closed 234 lower at 25,667, a full dayMove. The dip-buy was put on hold at 10:15 when the trend turned down; taken as written, above 25,775 near 11:15, it would have ended about 108 under.",
-   "bank": "Two scored: 49 wrong, 50 right. 49's 63,400 floor sat 682 under the 64,082 close, 1.17 dayMoves, and broke within the first hour of a 1,011-point fall to 63,071; the trend had read flat the night before. The replacement range 62,750–64,050 held into a 63,251 close with no trade.",
-   "change": "Bank Nifty's edges widen to 1.5 dayMoves from the close (62,350–64,150), though even that would not have held 49's floor; both Thursday calls carry no conditional trade, since both indices just fell a full dayMove and the trend bars buying."
-  },
-  {
    "date": "17-Dec-2026",
    "nifty": "One scored: 73 right by the box only. The no-lean range 25,400–25,950 held (low 25,456, high 25,680); Nifty closed 7 lower at 25,660 after recovering 204 from the low. No trade, so no money made.",
    "bank": "One scored: 51 right by the box only. The no-lean range 62,350–64,150 held (low 62,860, high 63,703); Bank Nifty closed 329 higher at 63,580. Standing aside avoided a late short but also missed the 720-point recovery.",
@@ -68,6 +62,12 @@
    "nifty": "One scored: 81 right. The no-lean range 24,900–25,550 held (low 25,027, high 25,496); Nifty closed near 25,148, down 127. No trade, ₹0.",
    "bank": "One scored: 59 right. The no-lean range 61,950–63,750 held (low 62,397, high 63,366); Bank Nifty closed near 62,720, down 130. No trade, ₹0.",
    "change": "None. Same formula for Thursday: Nifty 24,750–25,450, Bank Nifty 61,750–63,450 (trend-side floors wider), no lean, no trade after a 469-point swing."
+  },
+  {
+   "date": "01-Jan-2027",
+   "nifty": "One scored: 83 right. The no-lean range 24,800–25,475 held (low 25,139, high 25,340); Nifty closed near 25,276, down 34. No trade, ₹0.",
+   "bank": "One scored: 61 right. The no-lean range 61,300–63,450 held (low 62,404, high 63,005); Bank Nifty closed near 62,838, down 122. No trade, ₹0.",
+   "change": "None. Same formula for Monday: Nifty 25,000–25,550, Bank Nifty 61,950–63,750 (flat trend, even edges), no lean, no trade before Tuesday's expiry."
   }
  ]
 }
